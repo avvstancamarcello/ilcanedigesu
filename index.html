@@ -55,7 +55,7 @@
     h2 { font-size: 36.8px; margin: 0 0 1.5rem; }
     p { margin: 0 0 1.2rem; }
     .hero { padding-block: 4rem; }
-    .hero-copy { max-width: 39rem; }
+    .hero-copy { max-width: 43rem; margin-inline: auto; }
     .subtitle { font-size: inherit; line-height: 1.6; margin-top: 1.5rem; }
     .synopsis { color: var(--muted); }
     .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
@@ -76,7 +76,7 @@
     .button-secondary { background: transparent; color: var(--cedar); border-color: var(--cedar); }
     .button-secondary:hover { color: #fff; }
     .button:disabled { background: var(--card); border-color: var(--border); color: var(--muted); cursor: not-allowed; }
-    figure { margin: 3rem 0 0; }
+    figure { margin: 1.5rem 0 0; }
     .illustration-placeholder {
       display: block;
       min-height: 21rem;
@@ -87,8 +87,13 @@
     .illustration-placeholder img {
       display: block;
       width: 100%;
-      height: 21rem;
-      object-fit: cover;
+      height: auto;
+    }
+    .image-caption {
+      margin: 0 0 .6rem;
+      color: var(--cedar);
+      font-weight: 700;
+      text-align: center;
     }
     figcaption { color: var(--muted); font-size: inherit; font-style: italic; margin-top: .9rem; }
     .reading { padding-block: 4.5rem; border-top: 1px solid var(--border); }
@@ -101,10 +106,9 @@
     .note { color: var(--muted); font-size: inherit; margin-top: 1rem; }
     footer { padding-block: 1.5rem; color: var(--muted); font-size: 16px; }
     @media (min-width: 52rem) {
-      .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 5rem; align-items: center; padding-block: 6rem; }
-      figure { margin: 0; }
-      .illustration-placeholder { min-height: 33rem; }
-      .illustration-placeholder img { height: 33rem; }
+      .hero { padding-block: 6rem; }
+      figure { margin: 1.5rem 0 0; }
+      .illustration-placeholder { min-height: 0; }
     }
     @media (max-width: 600px) {
       body { font-size: clamp(16px, 4.1vw, 18px); line-height: 1.55; }
@@ -116,8 +120,7 @@
       .hero, .reading, .community { padding-block: 2rem; }
       .webbook { padding-block: 0 2rem; }
       .webbook-card { padding: 14px; border: 1px solid var(--border); border-radius: 12px; }
-      .illustration-placeholder { min-height: 14rem; }
-      .illustration-placeholder img { height: 14rem; }
+      .illustration-placeholder { min-height: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -141,6 +144,13 @@
       <div class="hero-copy">
         <p class="eyebrow">Una storia di amicizia e fedeltà</p>
         <h1 id="titolo">Kalev, il cane di Gesù</h1>
+        <figure>
+          <p class="image-caption">Il falegname Giuseppe accoglie Kalev</p>
+          <div class="illustration-placeholder">
+            <img src="./2-trucioli-di-legno.png" alt="Giuseppe insegna a Kalev a lavorare il legno nella bottega di Nazareth">
+          </div>
+          <figcaption>Il viaggio di un cucciolo chiamato Kalev, che significa «tutto cuore».</figcaption>
+        </figure>
         <p class="subtitle">«Io sono tutto per te, tu sarai tutto per me.» La storia di un legame fedele lungo le strade della Galilea, raccontata ad altezza di zampa.</p>
         <p class="synopsis">Nato piccolo e fragile in una notte rischiarata dalle stelle, un cucciolo dai riccioli dorati custodisce il segreto sussurratogli dalla madre: nel mondo sentirà tante voci frettolose, ma una sola gli farà battere forte il cuore. Tra i banchi affollati del mercato di Nazareth, due mani che profumano di legno di cedro lo sollevano con premura. Da quell'istante non sarà più soltanto un numero tra i cuccioli, <em>Dodici</em>, ma diventerà <strong>Kalev</strong> — «tutto cuore». Un racconto luminoso sulla fedeltà silenziosa, sulla fiducia e su quell'amicizia profonda che unisce da sempre l'uomo e il suo cane.</p>
         <div class="actions">
@@ -148,12 +158,6 @@
           <a class="button button-secondary" href="./ilcanediGesu.it_—_Vetrina_Web_Capitolo_I_(v3).html">Sfoglia il Web Book illustrato</a>
         </div>
       </div>
-      <figure>
-        <div class="illustration-placeholder">
-          <img src="./2-trucioli-di-legno.png" alt="Giuseppe insegna a Kalev a lavorare il legno nella bottega di Nazareth">
-        </div>
-        <figcaption>Nella quiete della bottega di Nazareth, tra il profumo del cedro e il calore del focolare, comincia il viaggio di un cucciolo chiamato «tutto cuore».</figcaption>
-      </figure>
     </section>
 
     <section class="reading" id="capitolo-1" aria-labelledby="titolo-capitolo">
