@@ -86,11 +86,12 @@
       --warning: #8f6524;
       --focus: #b84a24;
 
-      --display-size: clamp(2.5rem, 1.4rem + 4.2vw, 4.35rem);
-      --headline-size: clamp(1.75rem, 1.25rem + 2vw, 2.5rem);
-      --subhead-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
-      --body-size: clamp(1.03125rem, 0.98rem + 0.2vw, 1.125rem);
-      --label-size: clamp(0.72rem, 0.7rem + 0.12vw, 0.78rem);
+      --display-size: 36.8px;
+      --headline-size: 36.8px;
+      --body-size: 20px;
+      --label-size: 0.73rem;
+      --button-size: 16px;
+      --footer-size: 16px;
 
       --space-xs: 0.25rem;
       --space-sm: 0.5rem;
@@ -115,10 +116,11 @@
       background-color: var(--background);
       color: var(--on-surface);
       font-family: var(--font-body);
-      font-size: var(--body-size);
-      line-height: 1.65;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
+    html { -webkit-text-size-adjust: 100%; }
+    body { font-size: var(--body-size); }
     header { position: static !important; }
 
     .reading-progress-track {
@@ -162,7 +164,7 @@
     .brand-domain {
       font-family: var(--font-headline);
       font-weight: 700;
-      font-size: 1.35rem;
+      font-size: var(--label-size);
       letter-spacing: -0.01em;
       color: var(--on-surface);
     }
@@ -209,7 +211,7 @@
       background: var(--surface-container-low);
       color: var(--on-surface);
       font-family: var(--font-label);
-      font-size: 0.85rem;
+      font-size: var(--button-size);
       font-weight: 600;
       cursor: pointer;
       text-decoration: none;
@@ -266,7 +268,7 @@
       color: var(--primary);
     }
     .hero-lede {
-      font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+      font-size: var(--body-size);
       color: var(--on-surface-variant);
       max-width: 58ch;
       margin: 0 auto var(--space-lg);
@@ -408,7 +410,7 @@
     .dialogue-highlight p {
       margin: 0 0 var(--space-sm);
       font-family: var(--font-headline);
-      font-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+      font-size: var(--body-size);
       line-height: 1.45;
       color: var(--on-primary-container);
       font-weight: 600;
@@ -430,7 +432,7 @@
       font-family: var(--font-headline);
       font-style: italic;
       font-weight: 600;
-      font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      font-size: var(--body-size);
       line-height: 1.4;
       color: var(--on-surface);
       margin: 0 0 var(--space-sm);
@@ -462,7 +464,7 @@
       background-color: var(--primary);
       color: var(--on-primary);
       font-family: var(--font-label);
-      font-size: 0.875rem;
+      font-size: var(--button-size);
       font-weight: 600;
       cursor: pointer;
       transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
@@ -486,7 +488,7 @@
       background-color: transparent;
       color: var(--on-surface);
       font-family: var(--font-label);
-      font-size: 0.875rem;
+      font-size: var(--button-size);
       font-weight: 600;
       cursor: pointer;
       transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
@@ -504,7 +506,7 @@
 
     .inline-status {
       font-family: var(--font-label);
-      font-size: 0.8125rem;
+      font-size: var(--body-size);
       font-weight: 600;
       color: var(--tertiary);
       min-height: 1.25em;
@@ -561,7 +563,7 @@
     }
     .illustration-caption {
       margin-top: var(--space-md);
-      font-size: 0.9375rem;
+      font-size: var(--body-size);
       color: var(--on-surface-variant);
       line-height: 1.55;
     }
@@ -627,7 +629,7 @@
     .reader-panel-title {
       font-family: var(--font-headline);
       font-weight: 600;
-      font-size: var(--subhead-size);
+      font-size: var(--body-size);
       margin: 0;
       color: var(--on-surface);
     }
@@ -638,7 +640,7 @@
       border-radius: var(--rounded);
       padding: var(--space-md);
       color: var(--on-surface-variant);
-      font-size: 0.9375rem;
+      font-size: var(--body-size);
     }
     .saved-list {
       list-style: none;
@@ -660,7 +662,7 @@
     .saved-item-quote {
       font-family: var(--font-headline);
       font-style: italic;
-      font-size: 1.1rem;
+      font-size: var(--body-size);
       color: var(--on-surface);
       margin: 0;
     }
@@ -670,7 +672,7 @@
       align-items: center;
       justify-content: space-between;
       gap: var(--space-sm);
-      font-size: 0.8125rem;
+      font-size: var(--footer-size);
       color: var(--on-surface-variant);
     }
     .mini-action-btn {
@@ -681,7 +683,7 @@
       background: var(--background);
       color: var(--on-surface);
       font-family: var(--font-label);
-      font-size: 0.78rem;
+      font-size: var(--button-size);
       font-weight: 600;
       cursor: pointer;
     }
@@ -703,7 +705,7 @@
     }
     .field-label {
       font-family: var(--font-label);
-      font-size: 0.8125rem;
+      font-size: var(--body-size);
       font-weight: 700;
       color: var(--on-surface);
     }
@@ -712,7 +714,7 @@
     .field-textarea {
       width: 100%;
       font-family: var(--font-body);
-      font-size: 1rem;
+      font-size: var(--body-size);
       color: var(--on-surface);
       background: var(--surface-container-low);
       border: 1px solid var(--outline-variant);
@@ -734,7 +736,7 @@
       border-color: var(--primary);
     }
     .form-feedback {
-      font-size: 0.875rem;
+      font-size: var(--body-size);
       font-weight: 600;
       min-height: 1.25em;
     }
@@ -765,7 +767,7 @@
     }
     .comment-scene-tag {
       font-family: var(--font-label);
-      font-size: 0.72rem;
+      font-size: var(--label-size);
       font-weight: 700;
       letter-spacing: 0.06em;
       text-transform: uppercase;
@@ -781,7 +783,7 @@
       align-items: center;
       justify-content: space-between;
       gap: var(--space-sm);
-      font-size: 0.78rem;
+      font-size: var(--footer-size);
       color: var(--on-surface-variant);
     }
 
@@ -850,20 +852,20 @@
     .arch-title {
       font-family: var(--font-headline);
       font-weight: 600;
-      font-size: 1.55rem;
+      font-size: var(--body-size);
       line-height: 1.15;
       color: var(--on-surface);
       margin: 0;
     }
     .arch-desc {
-      font-size: 0.9375rem;
+      font-size: var(--body-size);
       color: var(--on-surface-variant);
       margin: 0;
       line-height: 1.5;
     }
     .arch-status {
       font-family: var(--font-label);
-      font-size: 0.78rem;
+      font-size: var(--label-size);
       font-weight: 700;
       color: var(--tertiary);
       margin-top: var(--space-xs);
@@ -893,7 +895,25 @@
       border-top: var(--warm-hairline);
       text-align: center;
       color: var(--on-surface-variant);
-      font-size: 0.875rem;
+      font-size: var(--footer-size);
+    }
+
+    @media (min-width: 52rem) {
+      :root {
+        --display-size: 44px;
+        --headline-size: 40px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      :root {
+        --display-size: 18.4px;
+        --headline-size: 18.4px;
+        --body-size: 16px;
+        --label-size: 8px;
+        --button-size: 9px;
+        --footer-size: 9px;
+      }
     }
 
     @media (max-width: 640px) {
