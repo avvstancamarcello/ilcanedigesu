@@ -222,12 +222,51 @@
       border-color: var(--primary);
     }
 
+    .share-menu {
+      position: relative;
+    }
+    .share-menu summary {
+      list-style: none;
+    }
+    .share-menu summary::-webkit-details-marker {
+      display: none;
+    }
+    .share-menu[open] {
+      z-index: 20;
+    }
+    .share-menu-list {
+      position: absolute;
+      top: calc(100% + var(--space-xs));
+      right: 0;
+      display: grid;
+      min-width: 180px;
+      gap: 2px;
+      padding: var(--space-xs);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      background: var(--background);
+      box-shadow: var(--soft-shadow-raised);
+    }
+    .share-menu-list a {
+      display: block;
+      padding: 8px 12px;
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      font-size: var(--label-size);
+      text-decoration: none;
+    }
+    .share-menu-list a:hover {
+      background: var(--surface-container-low);
+      color: var(--primary);
+    }
+
     /* Focus rings */
     a:focus-visible,
     button:focus-visible,
     input:focus-visible,
     textarea:focus-visible,
-    select:focus-visible {
+    select:focus-visible,
+    summary:focus-visible {
       outline: 2px solid var(--focus);
       outline-offset: 2px;
     }
@@ -958,6 +997,15 @@
         <a class="nav-pill-btn" href="#spazio-lettori" id="header-bookmark-link">
           Segnalibri &amp; Note (<span id="header-saved-count">0</span>)
         </a>
+        <details class="share-menu">
+          <summary class="nav-pill-btn">Condividi questa pagina</summary>
+          <div class="share-menu-list" aria-label="Condividi questa pagina">
+            <a data-share="whatsapp" href="https://wa.me/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a data-share="facebook" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a data-share="x" href="https://x.com/" target="_blank" rel="noopener noreferrer">X</a>
+            <a data-share="email" href="mailto:">Email</a>
+          </div>
+        </details>
       </div>
     </header>
 
@@ -1891,7 +1939,29 @@
       }
     }
 
+    function setupShareLinks() {
+      const pageUrl = new URL(window.location.href);
+      pageUrl.hash = ``;
+      const shareUrl = pageUrl.toString();
+      const shareTitle = document.title;
+      const encodedUrl = encodeURIComponent(shareUrl);
+      const encodedTitle = encodeURIComponent(shareTitle);
+
+      const shareLinks = {
+        whatsapp: `https://wa.me/?text=${encodeURIComponent(`${shareTitle} ${shareUrl}`)}`,
+        facebook: `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`,
+        x: `https://x.com/intent/tweet?text=${encodedTitle}&url=${encodedUrl}`,
+        email: `mailto:?subject=${encodedTitle}&body=${encodeURIComponent(`${shareTitle}\n${shareUrl}`)}`
+      };
+
+      document.querySelectorAll('[data-share]').forEach((link) => {
+        const shareTarget = link.dataset.share;
+        if (shareLinks[shareTarget]) link.href = shareLinks[shareTarget];
+      });
+    }
+
     async function initReaderApp() {
+      setupShareLinks();
       window.addEventListener('scroll', updateReadingProgress, { passive: true });
       updateReadingProgress();
 
