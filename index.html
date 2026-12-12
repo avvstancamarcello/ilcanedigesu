@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Scopri la storia di Kalev, il cane di Gesù: un racconto illustrato di fedeltà e amicizia.">
+  <title>Kalev, il cane di Gesù</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #faf6ed;
+      --ink: #292b28;
+      --muted: #58554e;
+      --cedar: #684536;
+      --terracotta: #994b34;
+      --border: #d8c8b6;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+    }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--terracotta);
+      outline-offset: 4px;
+    }
+    .wrap { width: min(100% - 2.5rem, 72rem); margin-inline: auto; }
+    .site-header { padding-block: 1.4rem; border-bottom: 1px solid var(--border); }
+    .brand, .eyebrow {
+      font-family: Arial, sans-serif;
+      font-size: .73rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .brand { color: var(--cedar); text-decoration: none; }
+    .eyebrow { color: var(--terracotta); margin: 0 0 1rem; }
+    h1, h2 { color: var(--cedar); font-weight: 400; line-height: 1.1; }
+    h1 { font-size: clamp(3rem, 9vw, 6.5rem); letter-spacing: -.045em; margin: 0; }
+    h2 { font-size: clamp(2.2rem, 5vw, 3.8rem); letter-spacing: -.035em; margin: 0 0 1.5rem; }
+    p { margin: 0 0 1.2rem; }
+    .hero { padding-block: 4rem; }
+    .hero-copy { max-width: 39rem; }
+    .subtitle { font-size: clamp(1.25rem, 2.6vw, 1.65rem); line-height: 1.5; margin-top: 1.5rem; }
+    .synopsis { color: var(--muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 3.25rem;
+      padding: .8rem 1.25rem;
+      border: 1px solid var(--terracotta);
+      background: var(--terracotta);
+      color: #fff;
+      font: 700 .88rem/1.3 Arial, sans-serif;
+      text-align: center;
+      text-decoration: none;
+    }
+    .button:hover { background: var(--cedar); border-color: var(--cedar); }
+    .button-secondary { background: transparent; color: var(--cedar); border-color: var(--cedar); }
+    .button-secondary:hover { color: #fff; }
+    .button:disabled { background: #e4d8c9; border-color: #e4d8c9; color: #554f48; cursor: not-allowed; }
+    figure { margin: 3rem 0 0; }
+    .illustration-placeholder {
+      display: grid;
+      min-height: 21rem;
+      place-items: center;
+      padding: 2rem;
+      border: 1px solid #cdb9a2;
+      background: #e8d9c4;
+      color: var(--cedar);
+      text-align: center;
+      font-style: italic;
+    }
+    figcaption { color: var(--muted); font-size: .9rem; font-style: italic; margin-top: .9rem; }
+    .reading { padding-block: 4.5rem; border-top: 1px solid var(--border); }
+    .reading-inner { max-width: 43rem; margin-inline: auto; }
+    .chapter-placeholder { font-size: 1.1rem; color: var(--muted); }
+    .webbook { padding-block: 1rem 4.5rem; }
+    .webbook-card { padding: clamp(2rem, 6vw, 4.5rem); background: #eee2d1; }
+    .webbook-card p:not(.eyebrow), .community p:not(.eyebrow) { max-width: 43rem; }
+    .community { padding-block: 4.5rem; background: #e1d1bc; }
+    .note { color: var(--muted); font-size: .9rem; margin-top: 1rem; }
+    footer { padding-block: 1.5rem; color: var(--muted); font-size: .85rem; }
+    @media (min-width: 52rem) {
+      .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 5rem; align-items: center; padding-block: 6rem; }
+      figure { margin: 0; }
+      .illustration-placeholder { min-height: 33rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap"><a class="brand" href="#inizio">il cane di Gesù</a></div>
+  </header>
+
+  <main id="inizio">
+    <section class="hero wrap" aria-labelledby="titolo">
+      <div class="hero-copy">
+        <p class="eyebrow">Una storia di amicizia e fedeltà</p>
+        <h1 id="titolo">Kalev, il cane di Gesù</h1>
+        <p class="subtitle">«Io sono tutto per te, tu sarai tutto per me.» La storia di un legame fedele lungo le strade della Galilea, raccontata ad altezza di zampa.</p>
+        <p class="synopsis">Nato piccolo e fragile in una notte rischiarata dalle stelle, un cucciolo dai riccioli dorati custodisce il segreto sussurratogli dalla madre: nel mondo sentirà tante voci frettolose, ma una sola gli farà battere forte il cuore. Tra i banchi affollati del mercato di Nazareth, due mani che profumano di legno di cedro lo sollevano con premura. Da quell'istante non sarà più soltanto un numero tra i cuccioli, <em>Dodici</em>, ma diventerà <strong>Kalev</strong> — «tutto cuore». Un racconto luminoso sulla fedeltà silenziosa, sulla fiducia e su quell'amicizia profonda che unisce da sempre l'uomo e il suo cane.</p>
+        <div class="actions">
+          <a class="button" href="#capitolo-1">Leggi il Capitolo I</a>
+          <a class="button button-secondary" href="./webbook-capitolo-1.html">Sfoglia il Web Book illustrato</a>
+        </div>
+      </div>
+      <figure>
+        <div class="illustration-placeholder">Illustrazione di Kalev sui trucioli</div>
+        <figcaption>Nella quiete della bottega di Nazareth, tra il profumo del cedro e il calore del focolare, comincia il viaggio di un cucciolo chiamato «tutto cuore».</figcaption>
+      </figure>
+    </section>
+
+    <section class="reading" id="capitolo-1" aria-labelledby="titolo-capitolo">
+      <div class="wrap reading-inner">
+        <p class="eyebrow">La storia di Kalev</p>
+        <h2 id="titolo-capitolo">Capitolo I</h2>
+        <p class="chapter-placeholder">Il testo del Capitolo I sarà disponibile prossimamente.</p>
+      </div>
+    </section>
+
+    <section class="webbook wrap" aria-labelledby="titolo-webbook">
+      <div class="webbook-card">
+        <p class="eyebrow">Le immagini del racconto</p>
+        <h2 id="titolo-webbook">Un'esperienza illustrata: il Web Book del Capitolo I</h2>
+        <p>Oltre alla lettura tradizionale, puoi entrare nel mondo di Kalev attraverso il Web Book dedicato al primo capitolo: un percorso visivo tra la stalla di Nazareth, la bottega dei trucioli di legno e le prime impronte sui sentieri, con le frasi più belle del racconto da portare con te.</p>
+        <div class="actions"><a class="button" href="./webbook-capitolo-1.html">Apri il Web Book del Capitolo I</a></div>
+      </div>
+    </section>
+
+    <section class="community" aria-labelledby="titolo-community">
+      <div class="wrap">
+        <p class="eyebrow">Il viaggio continua</p>
+        <h2 id="titolo-community">Ai 30.000 amici che ci seguono dai social</h2>
+        <p>Questa anticipazione gratuita nasce per condividere con voi il primo passo di un racconto a puntate dedicato a chi ama i cani, i sentieri all'aria aperta e le storie che scaldano il cuore. Se l'incontro tra Dodici e Gesù ti ha accompagnato fino alla soglia di Nazareth, salva questa pagina tra i preferiti: il cammino continua nel <strong>Capitolo II</strong>, tra le colline di Galilea.</p>
+        <div class="actions"><button class="button" type="button" disabled>Ordina la tua copia</button></div>
+        <p class="note">Informazioni per ordinare il libro prossimamente.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">Kalev, il cane di Gesù</div></footer>
+</body>
+</html>
