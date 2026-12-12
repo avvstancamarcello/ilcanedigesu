@@ -76,18 +76,24 @@
     .button-secondary { background: transparent; color: var(--cedar); border-color: var(--cedar); }
     .button-secondary:hover { color: #fff; }
     .button:disabled { background: var(--card); border-color: var(--border); color: var(--muted); cursor: not-allowed; }
-    figure { margin: 1.5rem 0 0; }
+    figure {
+      width: min(100%, 29rem);
+      margin: 1.5rem auto 0;
+    }
     .illustration-placeholder {
       display: block;
-      min-height: 21rem;
+      width: 100%;
+      aspect-ratio: 1 / 1;
       padding: 0;
       border: 1px solid var(--border);
       background: var(--card);
+      overflow: hidden;
     }
     .illustration-placeholder img {
       display: block;
       width: 100%;
-      height: auto;
+      height: 100%;
+      object-fit: cover;
     }
     .image-caption {
       margin: 0 0 .6rem;
