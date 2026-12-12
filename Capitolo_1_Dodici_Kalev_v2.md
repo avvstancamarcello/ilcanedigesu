@@ -1,0 +1,21 @@
+# CAPITOLO I • DODICI, L'INCONTRO A NAZARETH E LA PROMESSA
+
+Nella notte in cui una stella nuova rischiarò la campagna, in una stalla riparata dal vento, una cagna pastore dal pelo color miele diede alla luce dodici cuccioli. L'ultimo era piccolo e fragile come solo un neonato appare. Il pelo dell'ultimo partorito era di colore dorato come la polvere del deserto, ed i riccioli erano soffici come zucchero filato. La madre lo chiamò semplicemente **Dodici** e, prima che crescessero abbastanza da cercare casa altrove, gli sussurrò all'orecchio un segreto antico: *«Nel mondo incontrerai molte voci, frettolose ed incomprensibili, ma una sola farà battere forte il tuo cuore. Avvicinati a colui del quale comprenderai la voce: solo allora avrai trovato la tua casa»*.
+
+Quando i cuccioli furono pronti per essere affidati, la cucciolata fu portata al mercato di Nazareth. Era un momento delicato e pieno di incognite: tra i banchi affollati di fichi secchi, anfore e tessuti, i piccoli rischiavano di essere separati e affidati a padroni distratti, sempre di corsa o troppo severi per prendersi cura di un cane minuto. Dodici osservava i passanti tra il vociare dei mercanti e i richiami dei cammellieri, sentendo solo un frastuono confuso, finché il suo sguardo non incrociò quello di un giovane artigiano fermo vicino alla bottega del legname.
+
+Quel giovane era Gesù: protese le sue mani per sollevare Dodici con premura, mentre dalle sue dita saliva un profumo buono di pialla e legno di cedro, e gli parlò con una voce limpida e serena: *«Vieni, piccolo… **Io Sono** Gesù»*.
+
+Dodici si fermò di colpo. Il suono di quell'**"Io Sono"** gli attraversò il petto come una promessa solenne di vita insieme, antica e semplicissima allo stesso tempo: *io sono tutto per te, e tu sarai tutto per me*. Era il patto segreto che ogni cuore fedele riconosce al primo sguardo, e che lungo il cammino avrebbe preso la forma di una luce ancora più grande: *«Io sono la verità, la luce, la via»*.
+
+Gesù lo strinse a sé e gli disse: *«Non sarai più soltanto un numero tra i cuccioli, ma sarai **Kalev**, che significa "tutto cuore" e "colui che ascolta con fedeltà"»*.
+
+Da quel giorno la bottega di Giuseppe divenne la sua casa. Tra il profumo dei trucioli di cedro, la resina di terebinto e il pane appena sfornato da Maria, Kalev cresceva attento e silenzioso, dormendo accanto al banco da lavoro mentre Giuseppe piallava le travi e ascoltando Gesù che, la sera, gli parlava dei più deboli e degli ultimi. In quegli anni, Kalev imparò in silenzio a riconoscere i frutti, le erbe, i tuberi e gli ortaggi che gli uomini consumavano nei pranzi, ed i legumi che raccoglievano nei campi per cuocerli al focolare. Imparò a riconoscere le piante ed indicarle a Maria, nei campi che attraversavano nelle passeggiate insieme. Imparò a percepire il mormorio dei ruscelli dove Maria riempiva orci di acqua fresca e pulita, e sapeva condurla al fiume dove lavava la biancheria della famiglia.
+
+Passarono gli anni e giunse il mattino in cui Gesù, ormai pronto per la sua missione, si preparò a lasciare Nazareth.
+
+Arrivò il giorno in cui il profumo dei trucioli di legno e gli odori familiari sarebbero stati sostituiti dall'odore quotidiano della polvere dei viaggi con Gesù e dall'odore della terra arsa dal sole, ma anche dell'ombra dei boschi, degli alberi delle oasi, accompagnati dai profumi della macchia mediterranea. Sulla soglia di casa, l'aria sapeva di distacco e di attesa. Kalev si avvicinò a Maria e a Giuseppe: con uno sguardo limpido e fermo promise in silenzio di vegliare su Gesù lungo ogni strada, di anticiparne i passi e di non lasciarlo mai solo.
+
+Maria comprese quella promessa senza bisogno di parole. Si chinò con un sorriso commosso e pose delicatamente la mano sul petto di Kalev. In quell'istante, proprio sotto le sue dita, sul pelo beige del piccolo cane comparve la forma di un piccolo cuore, del colore della polvere rossastra — lo stesso colore della polvere dei sentieri che Kalev avrebbe percorso accanto a Gesù.
+
+*«Va', piccolo araldo»*, sussurrò Maria rassicurata. Quando la porta si aprì sulle prime luci dell'alba, Kalev scattò sulla strada sassosa davanti a Gesù, con la coda a bandiera alta e il cuore pronto a preparare la via.

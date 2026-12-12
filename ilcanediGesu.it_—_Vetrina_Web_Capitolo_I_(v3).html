@@ -1,0 +1,1910 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="terracotta">
+  <title>ilcanediGesu.it — Capitolo I: Dodici e il nome Kalev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* 1. Terracotta style tokens */
+      --background: #f9f3eb;
+      --surface-container-low: #f3e9dc;
+      --surface-container: #ede0d0;
+      --surface-container-high: #e4d4c0;
+
+      --on-surface: #261b15;
+      --on-surface-variant: #57483f;
+
+      --outline: #9e8a78;
+      --outline-variant: #dfd0be;
+
+      --primary: #b84a24;
+      --on-primary: #ffffff;
+      --primary-container: #f7ebe0;
+      --on-primary-container: #7d2e12;
+      --secondary: #8f6524;
+      --tertiary: #1d6356;
+      --tertiary-container: #e1efe9;
+      --on-tertiary-container: #13473d;
+      --error: #b82929;
+      --on-error: #ffffff;
+
+      --data-1: #b84a24;
+      --data-2: #1d6356;
+      --data-3: #b5893e;
+      --data-4: #8c3838;
+      --data-context: #a39384;
+
+      --font-headline: 'Cormorant Garamond', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Plus Jakarta Sans', sans-serif;
+
+      --rounded: 0.375rem;
+      --rounded-lg: 0.75rem;
+      --rounded-arch: 28px 28px 6px 6px;
+      --rounded-full: 9999px;
+
+      --soft-shadow: 0 4px 18px rgb(38 27 21 / 0.04);
+      --soft-shadow-raised: 0 8px 28px rgb(38 27 21 / 0.07);
+      --warm-hairline: 1px solid var(--outline-variant);
+      --brass-gradient: linear-gradient(90deg, #d8c3b0, #b5893e, #d8c3b0);
+
+      /* 2. Custom illustration & scene palette tokens */
+      --border-terracotta-soft: #c98a6b;
+      --border-emerald-soft: #b5d6c9;
+      --border-outline-btn: #c4b29e;
+      --coat-beige-light: #e5caa1;
+      --coat-beige-mid: #d3ad7a;
+      --coat-beige-deep: #be915a;
+      --coat-beige-shadow: #a57743;
+      --coat-outline: #7c562e;
+      --heart-dusty-rose: #b96d65;
+      --collar-red: #a93b2b;
+      --collar-gold: #cfa048;
+      --hearth-stone-light: #dfd1be;
+      --hearth-stone-mid: #cbb9a2;
+      --hearth-stone-dark: #8e745c;
+      --hearth-cavity: #3b261c;
+      --hearth-ember: #c44a22;
+      --hearth-flame: #e48b35;
+      --hearth-glow: #f3c46b;
+      --cedar-wood: #b9834f;
+      --cedar-shaving-1: #e4be89;
+      --cedar-shaving-2: #d4a368;
+      --floor-plaster: #efe3d2;
+      --wall-sunlight: #fcf7f0;
+
+      /* 3. Shared tokens */
+      --positive: #1d6356;
+      --warning: #8f6524;
+      --focus: #b84a24;
+
+      --display-size: clamp(2.5rem, 1.4rem + 4.2vw, 4.35rem);
+      --headline-size: clamp(1.75rem, 1.25rem + 2vw, 2.5rem);
+      --subhead-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+      --body-size: clamp(1.03125rem, 0.98rem + 0.2vw, 1.125rem);
+      --label-size: clamp(0.72rem, 0.7rem + 0.12vw, 0.78rem);
+
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    .reading-progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background-color: var(--surface-container);
+      z-index: 40;
+    }
+    .reading-progress-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--primary);
+      transition: width var(--dur-micro) linear;
+    }
+
+    .page-shell {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: var(--space-md) var(--space-lg) var(--space-3xl);
+    }
+    .page-shell * { min-width: 0; }
+
+    /* Top editorial masthead */
+    .masthead {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm) var(--space-md);
+      padding-block: var(--space-md);
+      border-bottom: var(--warm-hairline);
+    }
+    .masthead-brand {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .brand-domain {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.35rem;
+      letter-spacing: -0.01em;
+      color: var(--on-surface);
+    }
+    .brand-tag {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--secondary);
+    }
+    .masthead-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .badge-emerald {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      border: 1px solid var(--border-emerald-soft);
+      padding: 6px 12px;
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+
+    .nav-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 8px 16px;
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--border-outline-btn);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+    }
+    .nav-pill-btn:hover {
+      background: var(--surface-container);
+      border-color: var(--primary);
+    }
+
+    /* Focus rings */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Hero section */
+    .hero-block {
+      padding-block: var(--space-xl) var(--space-lg);
+      text-align: center;
+    }
+    .hero-kicker-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--display-size);
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      color: var(--on-surface);
+      margin: 0 auto var(--space-md);
+      max-width: 18ch;
+    }
+    .title em {
+      font-style: italic;
+      color: var(--primary);
+    }
+    .hero-lede {
+      font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+      color: var(--on-surface-variant);
+      max-width: 58ch;
+      margin: 0 auto var(--space-lg);
+      line-height: 1.6;
+    }
+
+    .ornament-rule {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: var(--space-lg) auto;
+      max-width: 540px;
+      color: var(--secondary);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+    .ornament-rule::before,
+    .ornament-rule::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--brass-gradient);
+    }
+
+    /* Opening warm vignette card */
+    .opening-vignette {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-lg);
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--soft-shadow);
+      margin-bottom: var(--space-2xl);
+      align-items: center;
+    }
+    @media (min-width: 720px) {
+      .opening-vignette {
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.25fr);
+        padding: var(--space-xl);
+      }
+    }
+    .vignette-art-wrap {
+      background: var(--background);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-sm);
+    }
+    .vignette-art-wrap svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .opening-intro-text h2 {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      line-height: 1.12;
+      margin: 0 0 var(--space-sm);
+      color: var(--on-surface);
+    }
+    .opening-intro-text h2 em {
+      font-style: italic;
+      color: var(--primary);
+    }
+    .opening-intro-text p {
+      margin: 0 0 var(--space-md);
+      color: var(--on-surface);
+    }
+    .opening-intro-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Narrative stream */
+    .chapter-stream {
+      max-width: 68ch;
+      margin: 0 auto;
+    }
+    .story-scene {
+      padding-block: var(--space-xl);
+      border-top: var(--warm-hairline);
+    }
+    .story-scene:first-child {
+      border-top: none;
+      padding-top: 0;
+    }
+    .scene-header {
+      margin-bottom: var(--space-md);
+    }
+    .scene-kicker {
+      display: block;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--secondary);
+      margin-bottom: var(--space-xs);
+    }
+    .scene-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      line-height: 1.12;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .scene-title em {
+      font-style: italic;
+      color: var(--primary);
+    }
+
+    .prose p {
+      margin: 0 0 var(--space-md);
+      max-width: 65ch;
+      color: var(--on-surface);
+    }
+    .prose p.has-dropcap::first-letter {
+      float: left;
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 3.5rem;
+      line-height: 0.84;
+      padding: 0.08em 0.12em 0 0;
+      color: var(--primary);
+    }
+
+    .dialogue-highlight {
+      background: var(--primary-container);
+      border-left: 3px solid var(--primary);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+      padding: var(--space-md) var(--space-lg);
+      margin: var(--space-lg) 0;
+    }
+    .dialogue-highlight p {
+      margin: 0 0 var(--space-sm);
+      font-family: var(--font-headline);
+      font-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+      line-height: 1.45;
+      color: var(--on-primary-container);
+      font-weight: 600;
+    }
+    .dialogue-highlight p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Quote card with Copy & Save actions */
+    .quote-card {
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      margin: var(--space-lg) 0;
+      box-shadow: var(--soft-shadow);
+    }
+    .quote-text {
+      font-family: var(--font-headline);
+      font-style: italic;
+      font-weight: 600;
+      font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      line-height: 1.4;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm);
+    }
+    .quote-source {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--secondary);
+      margin: 0 0 var(--space-md);
+    }
+    .quote-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: var(--rounded-full);
+      border: none;
+      background-color: var(--primary);
+      color: var(--on-primary);
+      font-family: var(--font-label);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .btn-primary:hover {
+      background-color: var(--on-primary-container);
+    }
+    .btn-primary:active {
+      transform: translateY(1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--border-outline-btn);
+      background-color: transparent;
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+    }
+    .btn-secondary:hover {
+      background-color: var(--surface-container);
+      border-color: var(--primary);
+    }
+    .btn-secondary.is-saved,
+    .btn-bookmark.is-active {
+      background-color: var(--tertiary-container);
+      border-color: var(--tertiary);
+      color: var(--on-tertiary-container);
+    }
+
+    .inline-status {
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--tertiary);
+      min-height: 1.25em;
+    }
+
+    /* Scene footer bookmark bar */
+    .scene-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: 1px dashed var(--outline-variant);
+    }
+    .scene-marker-motif {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--on-surface-variant);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* Centerpiece Illustration Figure */
+    .illustration-figure {
+      margin: var(--space-xl) calc(-1 * var(--space-sm));
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      box-shadow: var(--soft-shadow);
+    }
+    @media (min-width: 640px) {
+      .illustration-figure {
+        margin: var(--space-xl) 0;
+        padding: var(--space-lg);
+      }
+    }
+    .illustration-canvas-frame {
+      background: var(--background);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .illustration-canvas-frame svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .illustration-caption {
+      margin-top: var(--space-md);
+      font-size: 0.9375rem;
+      color: var(--on-surface-variant);
+      line-height: 1.55;
+    }
+    .illustration-caption strong {
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+
+    /* Reader Notebook & Comments Section */
+    .reader-space {
+      margin-top: var(--space-2xl);
+      background: var(--surface-container);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl) var(--space-lg);
+      border: var(--warm-hairline);
+    }
+    @media (min-width: 640px) {
+      .reader-space {
+        padding: var(--space-xl);
+      }
+    }
+    .reader-space-header {
+      margin-bottom: var(--space-lg);
+    }
+    .reader-space-header h2 {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      line-height: 1.12;
+      margin: var(--space-xs) 0 var(--space-sm);
+    }
+    .reader-space-header h2 em {
+      font-style: italic;
+      color: var(--primary);
+    }
+    .reader-space-header p {
+      margin: 0;
+      color: var(--on-surface-variant);
+      max-width: 60ch;
+    }
+
+    .reader-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-lg);
+    }
+    @media (min-width: 768px) {
+      .reader-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      }
+    }
+
+    .reader-panel {
+      background: var(--background);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--soft-shadow);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .reader-panel-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      margin: 0;
+      color: var(--on-surface);
+    }
+
+    .empty-state-box {
+      background: var(--surface-container-low);
+      border: 1px dashed var(--outline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      color: var(--on-surface-variant);
+      font-size: 0.9375rem;
+    }
+    .saved-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .saved-item {
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .saved-item-quote {
+      font-family: var(--font-headline);
+      font-style: italic;
+      font-size: 1.1rem;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .saved-item-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+    .mini-action-btn {
+      min-height: 44px;
+      padding: 6px 12px;
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--border-outline-btn);
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .mini-action-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-container);
+    }
+
+    /* Form styles */
+    .comment-form {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+    .field-input,
+    .field-select,
+    .field-textarea {
+      width: 100%;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      color: var(--on-surface);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: 12px 14px;
+      min-height: 44px;
+      transition: border-color var(--dur-micro) var(--ease-out);
+    }
+    .field-select {
+      padding-right: 36px;
+    }
+    .field-textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+    .field-input:focus,
+    .field-select:focus,
+    .field-textarea:focus {
+      border-color: var(--primary);
+    }
+    .form-feedback {
+      font-size: 0.875rem;
+      font-weight: 600;
+      min-height: 1.25em;
+    }
+    .form-feedback.is-error {
+      color: var(--error);
+    }
+    .form-feedback.is-success {
+      color: var(--positive);
+    }
+
+    .comment-card {
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+    .comment-card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-xs) var(--space-sm);
+      margin-bottom: var(--space-xs);
+    }
+    .comment-author {
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+    .comment-scene-tag {
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--secondary);
+    }
+    .comment-body {
+      margin: 0 0 var(--space-sm);
+      color: var(--on-surface);
+      line-height: 1.55;
+    }
+    .comment-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      font-size: 0.78rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Next Episodes Section for 30,000 followers */
+    .next-episodes {
+      margin-top: var(--space-2xl);
+      padding-top: var(--space-xl);
+      border-top: var(--warm-hairline);
+    }
+    .next-episodes-head {
+      text-align: center;
+      max-width: 60ch;
+      margin: 0 auto var(--space-xl);
+    }
+    .next-episodes-head h2 {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      line-height: 1.1;
+      margin: var(--space-xs) 0 var(--space-sm);
+    }
+    .next-episodes-head h2 em {
+      font-style: italic;
+      color: var(--primary);
+    }
+    .next-episodes-head p {
+      margin: 0;
+      color: var(--on-surface-variant);
+    }
+
+    .arch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-lg);
+      margin-bottom: var(--space-xl);
+    }
+    .arch-card {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-arch);
+      padding: 24px 20px 20px;
+      text-align: center;
+      box-shadow: var(--soft-shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      transition: box-shadow var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
+    }
+    .arch-card:hover {
+      box-shadow: var(--soft-shadow-raised);
+      transform: translateY(-2px);
+    }
+    .arch-card.is-featured {
+      background: var(--primary-container);
+      border-color: var(--border-terracotta-soft);
+    }
+    .arch-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+    .arch-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.55rem;
+      line-height: 1.15;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .arch-desc {
+      font-size: 0.9375rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+      line-height: 1.5;
+    }
+    .arch-status {
+      font-family: var(--font-label);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--tertiary);
+      margin-top: var(--space-xs);
+    }
+
+    .community-cta-box {
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-md);
+      box-shadow: var(--soft-shadow);
+    }
+    .community-cta-box p {
+      margin: 0;
+      max-width: 56ch;
+      color: var(--on-surface);
+    }
+
+    .site-footer {
+      margin-top: var(--space-2xl);
+      padding-top: var(--space-lg);
+      border-top: var(--warm-hairline);
+      text-align: center;
+      color: var(--on-surface-variant);
+      font-size: 0.875rem;
+    }
+
+    @media (max-width: 640px) {
+      .page-shell {
+        padding: var(--space-sm) var(--space-md) var(--space-2xl);
+      }
+      .masthead {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .reader-space {
+        padding: var(--space-lg) var(--space-md);
+      }
+      .scene-toolbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="reading-progress-track" aria-hidden="true">
+    <div class="reading-progress-fill" id="reading-progress-fill"></div>
+  </div>
+
+  <div class="page-shell">
+    <header class="masthead">
+      <div class="masthead-brand">
+        <span class="brand-domain">ilcanediGesu.it</span>
+        <span class="brand-tag">Anteprima Capitolo I</span>
+      </div>
+      <div class="masthead-actions">
+        <span class="badge-emerald">30.000 lettori</span>
+        <a class="nav-pill-btn" href="#spazio-lettori" id="header-bookmark-link">
+          Segnalibri &amp; Note (<span id="header-saved-count">0</span>)
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-block" aria-labelledby="hero-title">
+        <div class="hero-kicker-row">
+          <span class="kicker">Storia di un legame fedele · Capitolo I definitivo</span>
+        </div>
+        <h1 class="title" id="hero-title">Dodici e il nome <em>Kalev</em></h1>
+        <p class="hero-lede">
+          Un racconto caldo e intimo che si apre nel silenzio di una bottega di falegname,
+          tra trucioli di legno profumati di cedro, la voce di una madre nella stalla e
+          una promessa capace di attraversare tutta una vita.
+        </p>
+
+        <div class="ornament-rule" aria-hidden="true">Passo dopo Zampa</div>
+      </section>
+
+      <!-- Warm, non-confessional opening: Kalev sleeping on wood shavings in Nazareth -->
+      <section class="opening-vignette" aria-labelledby="opening-heading">
+        <div class="vignette-art-wrap">
+          <svg viewBox="0 0 360 250" role="img" aria-label="Kalev cucciolo dal manto beige che dorme serenamente sui trucioli di legno nella bottega di Nazareth">
+            <!-- Sunlit plaster background and floor -->
+            <rect x="0" y="0" width="360" height="250" fill="var(--wall-sunlight)" />
+            <rect x="0" y="166" width="360" height="84" fill="var(--floor-plaster)" />
+            <!-- Warm cedar carpenter bench edge in background -->
+            <rect x="18" y="34" width="150" height="16" rx="3" fill="var(--cedar-wood)" />
+            <rect x="34" y="50" width="14" height="118" fill="var(--hearth-stone-dark)" opacity="0.55" />
+            <!-- Soft cedar wood shavings bed -->
+            <ellipse cx="184" cy="186" rx="112" ry="26" fill="var(--cedar-shaving-2)" opacity="0.55" />
+            <path d="M90 182 Q115 166 138 184 Q158 164 185 180 Q212 165 236 184 Q260 168 278 186 Q244 204 182 204 Q122 204 90 182 Z" fill="var(--cedar-shaving-1)" />
+            <path d="M104 190 C112 178, 126 178, 122 192 C119 197, 108 197, 104 190 Z" fill="var(--cedar-wood)" opacity="0.55" />
+            <path d="M235 190 C243 177, 258 179, 253 193 C248 198, 238 196, 235 190 Z" fill="var(--cedar-wood)" opacity="0.55" />
+            <path d="M150 198 C162 190, 174 192, 168 201 C160 205, 152 203, 150 198 Z" fill="var(--cedar-shaving-2)" />
+            <!-- Curled sleeping beige puppy (exclusively beige coat, zero white) -->
+            <path d="M132 168 C132 138, 168 126, 204 134 C232 140, 246 158, 240 176 C234 188, 205 191, 176 190 C148 189, 132 182, 132 168 Z" fill="var(--coat-beige-mid)" stroke="var(--coat-outline)" stroke-width="2" />
+            <!-- Curly fur waves along back -->
+            <path d="M150 144 Q162 135 174 142 Q188 134 202 142 Q216 138 226 149" fill="none" stroke="var(--coat-beige-shadow)" stroke-width="2.2" stroke-linecap="round" />
+            <!-- Short curled beige tail resting neatly -->
+            <path d="M135 168 C122 162, 118 150, 126 144 C132 140, 140 146, 138 156" fill="var(--coat-beige-deep)" stroke="var(--coat-outline)" stroke-width="2" stroke-linecap="round" />
+            <!-- Collar -->
+            <path d="M206 147 C216 154, 219 166, 214 176" fill="none" stroke="var(--collar-red)" stroke-width="4.5" stroke-linecap="round" />
+            <!-- Resting head and ear -->
+            <ellipse cx="222" cy="162" rx="22" ry="18" fill="var(--coat-beige-light)" stroke="var(--coat-outline)" stroke-width="2" />
+            <!-- Natural hanging ear -->
+            <path d="M208 154 C198 156, 194 172, 202 178 C208 180, 214 172, 214 162 Z" fill="var(--coat-beige-deep)" stroke="var(--coat-outline)" stroke-width="1.8" />
+            <!-- Closed peaceful eye & nose -->
+            <path d="M225 159 Q230 163 235 159" fill="none" stroke="var(--coat-outline)" stroke-width="2" stroke-linecap="round" />
+            <ellipse cx="242" cy="165" rx="4" ry="3" fill="var(--coat-outline)" />
+            <!-- Soft curtain mustache -->
+            <path d="M233 166 Q238 175 232 178 Q227 175 229 167" fill="var(--coat-beige-mid)" stroke="var(--coat-outline)" stroke-width="1.4" />
+            <!-- Front paws tucked under chin -->
+            <ellipse cx="225" cy="182" rx="13" ry="6" fill="var(--coat-beige-mid)" stroke="var(--coat-outline)" stroke-width="1.8" />
+            <!-- Gentle floating Cedar curls -->
+            <path d="M74 175 Q84 168 88 178 Q80 183 74 175 Z" fill="var(--cedar-shaving-1)" stroke="var(--cedar-wood)" stroke-width="1.2" />
+            <path d="M284 178 Q296 170 302 180 Q291 186 284 178 Z" fill="var(--cedar-shaving-1)" stroke="var(--cedar-wood)" stroke-width="1.2" />
+          </svg>
+        </div>
+        <div class="opening-intro-text">
+          <span class="scene-kicker">Apertura · La Bottega di Nazareth</span>
+          <h2 id="opening-heading">Il sonno sui <em>trucioli di legno</em></h2>
+          <p>
+            Nella bottega di Nazareth la sera scendeva piano, portando con sé il profumo
+            resinoso del cedro appena piallato e il crepitio regolare delle braci nel
+            camino. Ai piedi del grande banco da lavoro, tra riccioli biondi di legno
+            morbido raccolti a mo' di giaciglio, dormiva un piccolo cane dal manto
+            beige caldo.
+          </p>
+          <p>
+            Non era nato in una casa comoda, eppure respirava al ritmo calmo della
+            stanza. Chiunque entri in questa storia non trova subito grandi discorsi,
+            ma una quiete semplice: la fiducia di chi si è sentito finalmente accolto
+            e non ha più bisogno di guardarsi alle spalle.
+          </p>
+        </div>
+      </section>
+
+      <article class="chapter-stream" id="capitolo-1">
+        <!-- Scene 1: La mamma di Dodici nella stalla -->
+        <section class="story-scene" id="scena-stalla" aria-labelledby="title-stalla">
+          <div class="scene-header">
+            <span class="scene-kicker">Parte I · Nella stalla</span>
+            <h2 class="scene-title" id="title-stalla">Il segreto della mamma di <em>Dodici</em></h2>
+          </div>
+
+          <div class="prose">
+            <p class="has-dropcap">
+              Molti mesi prima di conoscere il tepore di quei trucioli, quel cagnolino
+              aveva avuto un numero al posto di un nome. Era venuto al mondo in una
+              stalla polverosa, ultimo di una cucciolata numerosa dopo undici fratelli
+              più grandi e robusti. Chi custodiva il recinto non aveva latte né pane
+              per tutti e lo aveva chiamato semplicemente Dodici, come si conta ciò che
+              si sa di dover lasciare andare.
+            </p>
+            <p>
+              Sua madre, una cagna saggia e paziente dal pelo color miele, lo aveva
+              protetto dal freddo finché aveva potuto. Poi, nella mattina del distacco,
+              mentre lo spingeva dolcemente con il muso oltre la soglia di paglia,
+              gli aveva affidato il segreto che i cani si tramandano senza parole.
+            </p>
+          </div>
+
+          <div class="quote-card" data-quote-id="q1">
+            <p class="quote-text" id="quote-text-q1">
+              «Le voci degli uomini passeranno accanto alle tue orecchie come vento nella polvere.
+              Ma quando incontrerai la voce che ti farà battere forte il cuore, fermati:
+              quella sarà la tua casa per sempre.»
+            </p>
+            <p class="quote-source">La mamma di Dodici · Nella stalla</p>
+            <div class="quote-actions">
+              <button type="button" class="btn-primary" onclick="copyQuote('q1', this)">Copia citazione</button>
+              <button type="button" class="btn-secondary" id="save-btn-q1" onclick="toggleSaveQuote('q1')">Salva nei preferiti</button>
+              <span class="inline-status" id="status-q1" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="prose">
+            <p>
+              Dodici uscì dalla stalla con le zampe ancora incerte, portando nel petto
+              quel battito in attesa di essere riconosciuto. Non sapeva dove andare,
+              ma sapeva aspettare.
+            </p>
+          </div>
+
+          <div class="scene-toolbar">
+            <span class="scene-marker-motif">
+              <svg width="24" height="16" viewBox="0 0 24 16" aria-hidden="true">
+                <circle cx="6" cy="10" r="3" fill="var(--secondary)" />
+                <circle cx="3" cy="5" r="1.4" fill="var(--secondary)" />
+                <circle cx="7" cy="4" r="1.4" fill="var(--secondary)" />
+                <circle cx="10" cy="6" r="1.4" fill="var(--secondary)" />
+                <ellipse cx="18" cy="9" rx="3" ry="4.5" fill="var(--primary)" opacity="0.75" />
+              </svg>
+              Passaggio I · La stalla
+            </span>
+            <button type="button" class="btn-secondary btn-bookmark" id="bm-btn-scena-stalla" onclick="toggleBookmark('scena-stalla', 'La stalla e il segreto della madre')">
+              Metti segnalibro qui
+            </button>
+          </div>
+        </section>
+
+        <!-- Scene 2: L'incontro al mercato di Nazareth -->
+        <section class="story-scene" id="scena-mercato" aria-labelledby="title-mercato">
+          <div class="scene-header">
+            <span class="scene-kicker">Parte II · Il mercato di Nazareth</span>
+            <h2 class="scene-title" id="title-mercato">«Io Sono Gesù» e il nome <em>Kalev</em></h2>
+          </div>
+
+          <div class="prose">
+            <p class="has-dropcap">
+              Al mercato di Nazareth la giornata era un mosaico di colori e frastuono.
+              Dodici sgattaiolava tra cesti di fichi, rotoli di lino grezzo, tappeti
+              arrotolati e ruote di carri. Mercanti e passanti parlavano forte,
+              contrattavano, ridevano, chiamavano a gran voce. Per il cucciolo,
+              tutto quel vociare rimaneva rumore che scivolava via senza lasciare traccia.
+            </p>
+            <p>
+              Poi, vicino alla bottega dove l'odore dei trucioli di legno vinceva sulla
+              polvere della strada, qualcuno si chinò all'altezza dei suoi occhi. Non ci
+              furono fischi né ordini secchi. Il cuore di Dodici ebbe un sussulto così
+              nitido da togliergli il respiro: aveva riconosciuto la voce promessa da sua madre.
+            </p>
+          </div>
+
+          <div class="dialogue-highlight">
+            <p>
+              «Non avere paura, piccolo. <strong>Io Sono Gesù</strong>. Da oggi non sarai più un numero dimenticato:
+              <strong>io sono tutto per te, e tu sarai tutto per me</strong>.»
+            </p>
+            <p>
+              «Il tuo nome sarà <em>Kalev</em>, perché tu ascolti con tutto il cuore. Camminerai al mio passo,
+              verso ciò che non tramonta: <strong>Io sono la verità, la luce, la via</strong>.»
+            </p>
+          </div>
+
+          <div class="prose">
+            <p>
+              Dodici — che da quell'istante si chiamò Kalev — appoggiò il muso sul
+              palmo caldo di quelle mani che profumavano di pialla e legno nuovo.
+              Gesù non comprò stoffe né frutti in quel mercato: lo prese in braccio,
+              lo strinse al petto e lo portò a casa. Quella sera stessa, Kalev si
+              addormentò sui trucioli di legno della bottega, davanti al fuoco acceso,
+              ascoltando il respiro calmo di chi lo aveva chiamato per nome.
+            </p>
+          </div>
+
+          <div class="quote-card" data-quote-id="q2">
+            <p class="quote-text" id="quote-text-q2">
+              «Io Sono Gesù: io sono tutto per te, e tu sarai tutto per me.
+              Il tuo nome sarà Kalev, perché ascolti con tutto il cuore.»
+            </p>
+            <p class="quote-source">L'incontro al mercato di Nazareth · Capitolo I</p>
+            <div class="quote-actions">
+              <button type="button" class="btn-primary" onclick="copyQuote('q2', this)">Copia citazione</button>
+              <button type="button" class="btn-secondary" id="save-btn-q2" onclick="toggleSaveQuote('q2')">Salva nei preferiti</button>
+              <span class="inline-status" id="status-q2" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="scene-toolbar">
+            <span class="scene-marker-motif">
+              <svg width="24" height="16" viewBox="0 0 24 16" aria-hidden="true">
+                <circle cx="6" cy="10" r="3" fill="var(--secondary)" />
+                <circle cx="3" cy="5" r="1.4" fill="var(--secondary)" />
+                <circle cx="7" cy="4" r="1.4" fill="var(--secondary)" />
+                <circle cx="10" cy="6" r="1.4" fill="var(--secondary)" />
+                <ellipse cx="18" cy="9" rx="3" ry="4.5" fill="var(--primary)" opacity="0.75" />
+              </svg>
+              Passaggio II · Il mercato
+            </span>
+            <button type="button" class="btn-secondary btn-bookmark" id="bm-btn-scena-mercato" onclick="toggleBookmark('scena-mercato', 'Il mercato e il nome Kalev')">
+              Metti segnalibro qui
+            </button>
+          </div>
+        </section>
+
+        <!-- Centerpiece Illustration: Kalev davanti al camino su sfondo chiaro -->
+        <figure class="illustration-figure" aria-labelledby="caption-camino">
+          <div class="illustration-canvas-frame">
+            <svg viewBox="0 0 680 420" role="img" aria-label="Illustrazione stilizzata di Kalev dal manto esclusivamente beige, seduto di profilo davanti al camino su sfondo chiaro, con la coda a bandiera tesa a quarantacinque gradi, corta e proporzionata, e un piccolo cuore color polvere rossastra sul petto beige">
+              <!-- Clear light sunlit plaster backdrop -->
+              <rect x="0" y="0" width="680" height="420" fill="var(--background)" />
+              <rect x="0" y="305" width="680" height="115" fill="var(--floor-plaster)" />
+              <line x1="0" y1="305" x2="680" y2="305" stroke="var(--outline-variant)" stroke-width="1.5" />
+
+              <!-- Subtle sunlit wall warmth behind hearth -->
+              <ellipse cx="485" cy="215" rx="165" ry="135" fill="var(--hearth-glow)" opacity="0.16" />
+
+              <!-- Stone and plaster fireplace (Camino) on the right -->
+              <g>
+                <!-- Chimney breast -->
+                <rect x="390" y="42" width="210" height="263" rx="6" fill="var(--hearth-stone-light)" stroke="var(--hearth-stone-dark)" stroke-width="1.6" />
+                <!-- Top mantel shelf -->
+                <rect x="376" y="132" width="238" height="16" rx="4" fill="var(--cedar-wood)" stroke="var(--coat-outline)" stroke-width="1.5" />
+                <!-- Stone lintel & side pillars -->
+                <rect x="398" y="148" width="194" height="157" fill="var(--hearth-stone-mid)" />
+                <!-- Arched fireplace opening -->
+                <path d="M430 305 L430 212 C430 176, 560 176, 560 212 L560 305 Z" fill="var(--hearth-cavity)" />
+                <!-- Subtle stone blocks -->
+                <line x1="398" y1="196" x2="430" y2="196" stroke="var(--hearth-stone-dark)" stroke-width="1.2" opacity="0.6" />
+                <line x1="398" y1="250" x2="430" y2="250" stroke="var(--hearth-stone-dark)" stroke-width="1.2" opacity="0.6" />
+                <line x1="560" y1="196" x2="592" y2="196" stroke="var(--hearth-stone-dark)" stroke-width="1.2" opacity="0.6" />
+                <line x1="560" y1="250" x2="592" y2="250" stroke="var(--hearth-stone-dark)" stroke-width="1.2" opacity="0.6" />
+
+                <!-- Hearth logs and glowing fire -->
+                <rect x="454" y="286" width="84" height="12" rx="5" fill="var(--coat-outline)" />
+                <rect x="468" y="278" width="66" height="11" rx="5" transform="rotate(-8 495 282)" fill="var(--cedar-wood)" />
+                <!-- Warm flames -->
+                <path d="M470 284 C466 254, 484 234, 495 212 C505 232, 524 252, 518 284 Z" fill="var(--hearth-ember)" />
+                <path d="M480 284 C478 262, 489 246, 496 230 C504 246, 513 262, 509 284 Z" fill="var(--hearth-flame)" />
+                <path d="M488 284 C487 270, 493 260, 496 250 C501 260, 505 270, 503 284 Z" fill="var(--hearth-glow)" />
+                <!-- Soft hearth rug / wood shavings near fireplace -->
+                <path d="M326 318 Q340 310 352 320 Q340 326 326 318 Z" fill="var(--cedar-shaving-1)" stroke="var(--cedar-wood)" stroke-width="1" />
+                <path d="M356 324 Q368 317 377 325 Q366 330 356 324 Z" fill="var(--cedar-shaving-2)" stroke="var(--cedar-wood)" stroke-width="1" />
+              </g>
+
+              <!-- Soft floor shadow beneath seated Kalev -->
+              <ellipse cx="232" cy="312" rx="68" ry="12" fill="var(--hearth-stone-dark)" opacity="0.22" />
+
+              <!-- KALEV: Seated side profile facing the fireplace (right), 100% beige coat (zero white) -->
+              <g>
+                <!-- Short, proportioned flag tail held taut at 45 degrees, clearly separated from body -->
+                <!-- Base at rump (184, 260), tip at (146, 222) -> 45 degrees up-left, ~54px short proportional length -->
+                <path d="M185 260 C172 248, 160 236, 148 224 C144 220, 140 226, 143 233 C147 241, 154 248, 162 254 C169 259, 177 264, 184 264 Z"
+                      fill="var(--coat-beige-mid)" stroke="var(--coat-outline)" stroke-width="2" stroke-linejoin="round" />
+                <!-- Soft feathered plume fringe along the underside of the 45-deg tail -->
+                <path d="M150 232 Q153 241 160 245 Q162 251 170 255"
+                      fill="none" stroke="var(--coat-beige-light)" stroke-width="2.6" stroke-linecap="round" />
+
+                <!-- Seated hind leg (profile) -->
+                <path d="M186 248 C176 266, 178 292, 198 302 L236 306 C241 306, 244 300, 239 295 C231 289, 222 291, 217 284 C215 274, 219 258, 210 246 Z"
+                      fill="var(--coat-beige-deep)" stroke="var(--coat-outline)" stroke-width="2" stroke-linejoin="round" />
+
+                <!-- Main seated torso (beige coat, gentle curly contour) -->
+                <path d="M184 260 C183 234, 198 205, 222 184 C231 176, 248 175, 258 184 C272 198, 276 226, 266 254 C258 276, 238 292, 212 292 C194 292, 185 278, 184 260 Z"
+                      fill="var(--coat-beige-mid)" stroke="var(--coat-outline)" stroke-width="2" stroke-linejoin="round" />
+
+                <!-- Subtle beige curly coat texture strokes on torso -->
+                <path d="M204 234 Q212 226 220 233 Q228 226 236 234" fill="none" stroke="var(--coat-beige-shadow)" stroke-width="1.8" stroke-linecap="round" />
+                <path d="M200 256 Q210 249 218 256 Q227 250 234 258" fill="none" stroke="var(--coat-beige-shadow)" stroke-width="1.8" stroke-linecap="round" />
+
+                <!-- Lighter beige chest area (strictly beige, zero white) -->
+                <path d="M244 190 C259 198, 270 218, 265 245 C262 259, 254 268, 246 270 C249 246, 249 215, 244 190 Z"
+                      fill="var(--coat-beige-light)" />
+
+                <!-- Small dusty-red heart mark on his beige chest -->
+                <path d="M258 214 C258 211, 254 209, 252 212 C250 209, 246 211, 246 214 C246 218, 252 222, 252 223 C252 222, 258 218, 258 214 Z"
+                      fill="var(--heart-dusty-rose)" opacity="0.92" />
+
+                <!-- Straight front leg in seated profile -->
+                <path d="M242 232 L245 298 C245 304, 252 308, 263 308 C270 308, 272 302, 266 298 C261 295, 259 292, 258 282 L256 232"
+                      fill="var(--coat-beige-mid)" stroke="var(--coat-outline)" stroke-width="2" stroke-linejoin="round" />
+
+                <!-- Warm terracotta-red collar and small gold heart charm -->
+                <path d="M225 182 C238 190, 252 192, 262 187" fill="none" stroke="var(--collar-red)" stroke-width="5.5" stroke-linecap="round" />
+                <circle cx="257" cy="193" r="4" fill="var(--collar-gold)" stroke="var(--coat-outline)" stroke-width="1.2" />
+
+                <!-- Head in calm side profile facing the fire -->
+                <path d="M226 164 C224 146, 236 134, 254 134 C269 134, 279 144, 282 156 L296 159 C301 160, 302 167, 297 171 C292 175, 281 176, 274 176 C269 183, 256 187, 244 185 C232 183, 227 174, 226 164 Z"
+                      fill="var(--coat-beige-light)" stroke="var(--coat-outline)" stroke-width="2" stroke-linejoin="round" />
+
+                <!-- Soft natural curls on crown -->
+                <path d="M236 140 Q244 132 252 136 Q261 131 268 138" fill="none" stroke="var(--coat-outline)" stroke-width="1.8" stroke-linecap="round" />
+
+                <!-- Natural proportioned ear ending cleanly near jaw/lip line -->
+                <path d="M237 148 C227 151, 224 166, 230 175 C235 180, 243 176, 245 166 C246 157, 243 148, 237 148 Z"
+                      fill="var(--coat-beige-deep)" stroke="var(--coat-outline)" stroke-width="1.8" />
+
+                <!-- Curtain mustache (baffi a tendina) covering mouth line -->
+                <path d="M276 164 C282 164, 289 167, 292 173 C286 177, 278 176, 273 172 Z"
+                      fill="var(--coat-beige-mid)" stroke="var(--coat-outline)" stroke-width="1.5" stroke-linejoin="round" />
+
+                <!-- Expressive dark eye looking warmly toward the fire & nose -->
+                <circle cx="268" cy="153" r="3.4" fill="var(--on-surface)" />
+                <circle cx="269" cy="152" r="1" fill="var(--coat-beige-light)" />
+                <ellipse cx="297" cy="161" rx="4.2" ry="3.2" fill="var(--on-surface)" />
+              </g>
+            </svg>
+          </div>
+          <figcaption class="illustration-caption" id="caption-camino">
+            <strong>Kalev davanti al camino nella bottega di Nazareth</strong> — Seduto di profilo davanti al calore
+            delle braci, con il manto beige, la coda a bandiera raccolta e fiera, e il piccolo cuore color polvere
+            rossastra sul petto.
+          </figcaption>
+        </figure>
+
+        <!-- Scene 3: Gli anni tra la bottega e i campi con Maria -->
+        <section class="story-scene" id="scena-maria" aria-labelledby="title-maria">
+          <div class="scene-header">
+            <span class="scene-kicker">Parte III · Tra la bottega e i campi</span>
+            <h2 class="scene-title" id="title-maria">I giorni lenti con <em>Maria</em></h2>
+          </div>
+
+          <div class="prose">
+            <p class="has-dropcap">
+              I giorni nella casa di Nazareth scorrevano come un fiume limpido tra le
+              pietre. Al mattino Kalev accompagnava Gesù al banco del legname, dove
+              imparava a distinguere il passo svelto dei vicini dal silenzio concentrato
+              di chi lavora con cura. Nel pomeriggio usciva lungo i sentieri d'erba
+              secca e di ulivi insieme a Maria.
+            </p>
+            <p>
+              Con lei non serviva correre lontano. Maria camminava piano tra i campi
+              pieni di anemoni e finocchio selvatico, raccogliendo erbe per la cena
+              e fermandosi a salutare le donne vicino al pozzo. Kalev restava mezzo
+              passo davanti, con la coda a bandiera alta e vigile, voltandosi spesso per
+              assicurarsi che lo sguardo dolce della madre di Gesù fosse sereno.
+            </p>
+            <p>
+              Quando rientravano al tramonto, il cane conosceva già il suo posto
+              davanti al camino: seduto composto accanto al legno che ardeva, imparava
+              che la fedeltà non è fatta di clamore, ma di presenza costante nei giorni
+              ordinari.
+            </p>
+          </div>
+
+          <div class="scene-toolbar">
+            <span class="scene-marker-motif">
+              <svg width="24" height="16" viewBox="0 0 24 16" aria-hidden="true">
+                <circle cx="6" cy="10" r="3" fill="var(--secondary)" />
+                <circle cx="3" cy="5" r="1.4" fill="var(--secondary)" />
+                <circle cx="7" cy="4" r="1.4" fill="var(--secondary)" />
+                <circle cx="10" cy="6" r="1.4" fill="var(--secondary)" />
+                <ellipse cx="18" cy="9" rx="3" ry="4.5" fill="var(--primary)" opacity="0.75" />
+              </svg>
+              Passaggio III · Bottega e campi
+            </span>
+            <button type="button" class="btn-secondary btn-bookmark" id="bm-btn-scena-maria" onclick="toggleBookmark('scena-maria', 'I giorni nella bottega e nei campi con Maria')">
+              Metti segnalibro qui
+            </button>
+          </div>
+        </section>
+
+        <!-- Scene 4: Il congedo e il piccolo cuore color polvere rossastra -->
+        <section class="story-scene" id="scena-congedo" aria-labelledby="title-congedo">
+          <div class="scene-header">
+            <span class="scene-kicker">Parte IV · Il sigillo sul petto</span>
+            <h2 class="scene-title" id="title-congedo">Il congedo e il piccolo <em>cuore</em></h2>
+          </div>
+
+          <div class="prose">
+            <p class="has-dropcap">
+              Venne il tempo in cui le strade di Galilea chiamarono Gesù lontano dalle
+              mura tranquille di Nazareth. Prima di varcare la soglia della bottega
+              verso un orizzonte più vasto, ci fu un istante raccolto di silenzio
+              davanti al focolare ormai tiepido.
+            </p>
+            <p>
+              Maria accarezzò la fronte riccioluta del cane e sfiorò con le dita il
+              petto beige di Kalev, proprio lì dove tra il pelo chiaro spiccava un
+              segno minuscolo e inconfondibile: <strong>un piccolo cuore color polvere
+              rossastra</strong>, simile a una goccia di terra rossa di Galilea posata
+              per sempre sopra il battito che aveva riconosciuto la voce.
+            </p>
+            <p>
+              Quello fu il congedo dalla vita nascosta e l'inizio del cammino aperto:
+              un cane piccolo, un cuore visibile sul petto, e una promessa silenziosa
+              che non avrebbe mai conosciuto stanchezza.
+            </p>
+          </div>
+
+          <div class="quote-card" data-quote-id="q3">
+            <p class="quote-text" id="quote-text-q3">
+              «Sul petto beige portava un piccolo cuore color polvere rossastra:
+              il segno silenzioso di chi non ascolta con le orecchie, ma con tutta la vita.»
+            </p>
+            <p class="quote-source">Il congedo da Nazareth · Capitolo I</p>
+            <div class="quote-actions">
+              <button type="button" class="btn-primary" onclick="copyQuote('q3', this)">Copia citazione</button>
+              <button type="button" class="btn-secondary" id="save-btn-q3" onclick="toggleSaveQuote('q3')">Salva nei preferiti</button>
+              <span class="inline-status" id="status-q3" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="scene-toolbar">
+            <span class="scene-marker-motif">
+              <svg width="24" height="16" viewBox="0 0 24 16" aria-hidden="true">
+                <circle cx="6" cy="10" r="3" fill="var(--secondary)" />
+                <circle cx="3" cy="5" r="1.4" fill="var(--secondary)" />
+                <circle cx="7" cy="4" r="1.4" fill="var(--secondary)" />
+                <circle cx="10" cy="6" r="1.4" fill="var(--secondary)" />
+                <ellipse cx="18" cy="9" rx="3" ry="4.5" fill="var(--primary)" opacity="0.75" />
+              </svg>
+              Passaggio IV · Il congedo
+            </span>
+            <button type="button" class="btn-secondary btn-bookmark" id="bm-btn-scena-congedo" onclick="toggleBookmark('scena-congedo', 'Il congedo e il piccolo cuore')">
+              Metti segnalibro qui
+            </button>
+          </div>
+        </section>
+      </article>
+
+      <!-- Reader Space: Bookmarks, Saved Quotes, Reader Comments -->
+      <section class="reader-space" id="spazio-lettori" aria-labelledby="reader-space-title">
+        <div class="reader-space-header">
+          <span class="kicker">Il tuo taccuino di lettura</span>
+          <h2 id="reader-space-title">Segnalibri, citazioni e <em>commenti</em></h2>
+          <p>
+            Conserva il punto in cui sei arrivato, raccogli le frasi che ti hanno colpito
+            di più e lascia un tuo pensiero sul Capitolo I.
+          </p>
+        </div>
+
+        <div class="reader-grid">
+          <div class="reader-panel">
+            <h3 class="reader-panel-title">Il tuo segnalibro e le frasi salvate</h3>
+
+            <div id="bookmark-container"></div>
+
+            <div>
+              <h4 class="field-label" style="margin: 0 0 var(--space-sm);">Citazioni salvate</h4>
+              <div id="saved-quotes-container"></div>
+            </div>
+
+            <div style="margin-top: auto; padding-top: var(--space-sm);">
+              <button type="button" class="btn-secondary" onclick="exportReaderNotes()">
+                Scarica i tuoi appunti (.txt)
+              </button>
+              <div class="inline-status" id="export-status" aria-live="polite" style="margin-top: var(--space-xs);"></div>
+            </div>
+          </div>
+
+          <div class="reader-panel">
+            <h3 class="reader-panel-title">Lascia un commento sulla storia</h3>
+            <form class="comment-form" id="reader-comment-form" onsubmit="handleCommentSubmit(event)" novalidate>
+              <div class="field-group">
+                <label class="field-label" for="reader-name">Il tuo nome o firma</label>
+                <input class="field-input" type="text" id="reader-name" name="readerName" maxlength="60" placeholder="Es. Chiara da Firenze" required>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="reader-scene">Passaggio del Capitolo I</label>
+                <select class="field-select" id="reader-scene" name="readerScene">
+                  <option value="La bottega e i trucioli di legno">La bottega e i trucioli di legno</option>
+                  <option value="La mamma di Dodici nella stalla">La mamma di Dodici nella stalla</option>
+                  <option value="L'incontro al mercato: Io Sono Gesù">L'incontro al mercato: Io Sono Gesù</option>
+                  <option value="I giorni con Maria e il congedo">I giorni con Maria e il congedo</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="reader-comment">Il tuo pensiero o impressione</label>
+                <textarea class="field-textarea" id="reader-comment" name="readerComment" maxlength="600" placeholder="Racconta quale momento o parola ti è rimasta nel cuore..." required></textarea>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md);">
+                <button type="submit" class="btn-primary">Pubblica commento</button>
+                <span class="form-feedback" id="comment-feedback" aria-live="polite"></span>
+              </div>
+            </form>
+
+            <div>
+              <h4 class="field-label" style="margin: var(--space-sm) 0;">I tuoi commenti salvati</h4>
+              <div id="comments-list-container"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing Invitation for 30,000 Followers -->
+      <section class="next-episodes" aria-labelledby="next-title">
+        <div class="next-episodes-head">
+          <span class="kicker">Per i 30.000 amici di ilcanediGesu.it</span>
+          <h2 id="next-title">Continua il cammino nelle <em>prossime puntate</em></h2>
+          <p>
+            Il viaggio di Kalev è appena cominciato. Nei prossimi appuntamenti su
+            ilcanediGesu.it scoprirai come quel cucciolo ascoltatore divenne l'araldo
+            che apriva la strada nei villaggi di Galilea.
+          </p>
+        </div>
+
+        <div class="arch-grid">
+          <div class="arch-card is-featured">
+            <div>
+              <span class="arch-kicker">Prossima uscita · Capitolo II</span>
+              <h3 class="arch-title">Il cane che precedeva Gesù</h3>
+            </div>
+            <p class="arch-desc">
+              Sulle colline di Galilea, Kalev corre avanti prima dell'alba e chiama a
+              raccolta gli stormi e i dimenticati dei villaggi.
+            </p>
+            <span class="arch-status">In arrivo su ilcanediGesu.it</span>
+          </div>
+
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">A seguire · Capitolo III</span>
+              <h3 class="arch-title">Il nuovo branco e il Grande Lupo</h3>
+            </div>
+            <p class="arch-desc">
+              L'incontro disarmato nei boschi del Tabor e la nascita dei branchi di
+              randagi che imparano la cura dei più fragili.
+            </p>
+            <span class="arch-status">In preparazione</span>
+          </div>
+
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">A seguire · Capitolo IV</span>
+              <h3 class="arch-title">Il profumo delle lacrime</h3>
+            </div>
+            <p class="arch-desc">
+              Lungo i sentieri verso Cafarnao, dove il fiuto di Kalev riconosce chi
+              piange in silenzio dietro le porte chiuse.
+            </p>
+            <span class="arch-status">In preparazione</span>
+          </div>
+        </div>
+
+        <div class="community-cta-box">
+          <p>
+            Fai parte dei <strong>30.000 follower</strong> che accompagnano questa storia fin dal primo giorno?
+            Segna il tuo interesse per leggere subito i Capitoli II, III e IV appena saranno online su
+            <strong>ilcanediGesu.it</strong>.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-md);">
+            <button type="button" class="btn-primary" id="follow-episodes-btn" onclick="toggleFollowUpcoming()">
+              Segui le prossime puntate (Capitoli II, III e IV)
+            </button>
+            <span class="inline-status" id="follow-status" aria-live="polite"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        ilcanediGesu.it · «Il cane di Gesù — Kalev» · Narrazione di Marcello Stanca · Anteprima dedicata ai lettori
+      </p>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    const QUOTES_MAP = {
+      q1: {
+        text: `«Le voci degli uomini passeranno accanto alle tue orecchie come vento nella polvere. Ma quando incontrerai la voce che ti farà battere forte il cuore, fermati: quella sarà la tua casa per sempre.»`,
+        source: `La mamma di Dodici · Nella stalla`
+      },
+      q2: {
+        text: `«Io Sono Gesù: io sono tutto per te, e tu sarai tutto per me. Il tuo nome sarà Kalev, perché ascolti con tutto il cuore.»`,
+        source: `L'incontro al mercato di Nazareth · Capitolo I`
+      },
+      q3: {
+        text: `«Sul petto beige portava un piccolo cuore color polvere rossastra: il segno silenzioso di chi non ascolta con le orecchie, ma con tutta la vita.»`,
+        source: `Il congedo da Nazareth · Capitolo I`
+      }
+    };
+
+    let readerState = {
+      bookmark: null,
+      savedQuoteIds: [],
+      comments: [],
+      followingUpcoming: false
+    };
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`)
+        .replace(/'/g, `&#39;`);
+    }
+
+    async function persistReaderState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+          await window.notebookAppApi.setAppState({
+            bookmark: readerState.bookmark,
+            savedQuoteIds: readerState.savedQuoteIds,
+            comments: readerState.comments,
+            followingUpcoming: readerState.followingUpcoming
+          });
+        }
+      } catch (err) {
+        // Silent fallback if outside host environment
+      }
+    }
+
+    function updateReadingProgress() {
+      const fill = document.getElementById('reading-progress-fill');
+      if (!fill) return;
+      const docEl = document.documentElement;
+      const scrollTop = window.scrollY || docEl.scrollTop || 0;
+      const maxScroll = Math.max(1, docEl.scrollHeight - window.innerHeight);
+      const pct = Math.min(100, Math.max(0, Math.round((scrollTop / maxScroll) * 100)));
+      fill.style.width = `${pct}%`;
+    }
+
+    function renderReaderUI() {
+      const headerCountEl = document.getElementById('header-saved-count');
+      if (headerCountEl) {
+        const total = readerState.savedQuoteIds.length + readerState.comments.length + (readerState.bookmark ? 1 : 0);
+        headerCountEl.textContent = String(total);
+      }
+
+      // Update quote buttons
+      Object.keys(QUOTES_MAP).forEach((qId) => {
+        const btn = document.getElementById(`save-btn-${qId}`);
+        if (!btn) return;
+        const isSaved = readerState.savedQuoteIds.includes(qId);
+        btn.classList.toggle('is-saved', isSaved);
+        btn.textContent = isSaved ? `Salvata nei preferiti` : `Salva nei preferiti`;
+      });
+
+      // Update scene bookmark buttons
+      const allBmBtns = document.querySelectorAll('.btn-bookmark');
+      allBmBtns.forEach((btn) => {
+        const sceneId = btn.id.replace('bm-btn-', '');
+        const isCurrent = readerState.bookmark && readerState.bookmark.id === sceneId;
+        btn.classList.toggle('is-active', Boolean(isCurrent));
+        btn.textContent = isCurrent ? `Segnalibro attivo qui` : `Metti segnalibro qui`;
+      });
+
+      // Render bookmark panel
+      const bmContainer = document.getElementById('bookmark-container');
+      if (bmContainer) {
+        if (!readerState.bookmark) {
+          bmContainer.innerHTML = `<div class="empty-state-box">Nessun segnalibro salvato. Premi «Metti segnalibro qui» alla fine di qualsiasi passaggio per ricordare il punto esatto della tua lettura.</div>`;
+        } else {
+          bmContainer.innerHTML = `
+            <div class="saved-item">
+              <div class="saved-item-meta">
+                <span><strong>Segnalibro attivo:</strong> ${escapeHtml(readerState.bookmark.label)}</span>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xs);">
+                <button type="button" class="mini-action-btn" onclick="jumpToScene('${escapeHtml(readerState.bookmark.id)}')">Torna al passaggio</button>
+                <button type="button" class="mini-action-btn" onclick="clearBookmark()">Rimuovi segnalibro</button>
+              </div>
+            </div>
+          `;
+        }
+      }
+
+      // Render saved quotes
+      const quotesContainer = document.getElementById('saved-quotes-container');
+      if (quotesContainer) {
+        if (readerState.savedQuoteIds.length === 0) {
+          quotesContainer.innerHTML = `<div class="empty-state-box">Non hai ancora salvato citazioni. Usa «Salva nei preferiti» sotto le frasi del Capitolo I per raccoglierle qui.</div>`;
+        } else {
+          const listHtml = readerState.savedQuoteIds.map((id) => {
+            const item = QUOTES_MAP[id];
+            if (!item) return ``;
+            return `
+              <li class="saved-item">
+                <p class="saved-item-quote">${escapeHtml(item.text)}</p>
+                <div class="saved-item-meta">
+                  <span>${escapeHtml(item.source)}</span>
+                  <div style="display: flex; gap: var(--space-xs);">
+                    <button type="button" class="mini-action-btn" onclick="copySavedQuote('${escapeHtml(id)}', this)">Copia</button>
+                    <button type="button" class="mini-action-btn" onclick="toggleSaveQuote('${escapeHtml(id)}')">Togli</button>
+                  </div>
+                </div>
+              </li>
+            `;
+          }).join(``);
+          quotesContainer.innerHTML = `<ul class="saved-list">${listHtml}</ul>`;
+        }
+      }
+
+      // Render comments list
+      const commentsContainer = document.getElementById('comments-list-container');
+      if (commentsContainer) {
+        if (readerState.comments.length === 0) {
+          commentsContainer.innerHTML = `<div class="empty-state-box">Scrivi qui sopra il tuo primo commento o pensiero su Dodici e Kalev: resterà salvato nel tuo taccuino di lettura.</div>`;
+        } else {
+          const cHtml = readerState.comments.map((c) => {
+            return `
+              <li class="comment-card">
+                <div class="comment-card-head">
+                  <span class="comment-author">${escapeHtml(c.author)}</span>
+                  <span class="comment-scene-tag">${escapeHtml(c.scene)}</span>
+                </div>
+                <p class="comment-body">${escapeHtml(c.text)}</p>
+                <div class="comment-foot">
+                  <span>${escapeHtml(c.date)}</span>
+                  <button type="button" class="mini-action-btn" onclick="removeComment('${escapeHtml(c.id)}', this)">Elimina</button>
+                </div>
+              </li>
+            `;
+          }).join(``);
+          commentsContainer.innerHTML = `<ul class="saved-list">${cHtml}</ul>`;
+        }
+      }
+
+      // Update follow upcoming button
+      const followBtn = document.getElementById('follow-episodes-btn');
+      const followStatus = document.getElementById('follow-status');
+      if (followBtn && followStatus) {
+        if (readerState.followingUpcoming) {
+          followBtn.textContent = `Iscrizione alle prossime puntate salvata`;
+          followStatus.textContent = `Ti abbiamo segnato tra i lettori in attesa dei Capitoli II, III e IV su ilcanediGesu.it.`;
+        } else {
+          followBtn.textContent = `Segui le prossime puntate (Capitoli II, III e IV)`;
+          followStatus.textContent = ``;
+        }
+      }
+    }
+
+    function copyTextToClipboard(text, statusEl) {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(text).then(() => {
+          if (statusEl) statusEl.textContent = `Citazione copiata negli appunti.`;
+        }).catch(() => {
+          fallbackCopy(text, statusEl);
+        });
+      } else {
+        fallbackCopy(text, statusEl);
+      }
+    }
+
+    function fallbackCopy(text, statusEl) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        if (statusEl) statusEl.textContent = `Citazione copiata negli appunti.`;
+      } catch (e) {
+        if (statusEl) statusEl.textContent = `Seleziona il testo della citazione per copiarlo.`;
+      }
+    }
+
+    function copyQuote(qId, btn) {
+      const q = QUOTES_MAP[qId];
+      const statusEl = document.getElementById(`status-${qId}`);
+      if (!q) return;
+      copyTextToClipboard(`${q.text} — ${q.source} (ilcanediGesu.it)`, statusEl);
+    }
+
+    function copySavedQuote(qId, btn) {
+      const q = QUOTES_MAP[qId];
+      if (!q) return;
+      copyTextToClipboard(`${q.text} — ${q.source} (ilcanediGesu.it)`, null);
+      if (btn) {
+        const prev = btn.textContent;
+        btn.textContent = `Copiata`;
+        setTimeout(() => { btn.textContent = prev; }, 1600);
+      }
+    }
+
+    async function toggleSaveQuote(qId) {
+      if (!QUOTES_MAP[qId]) return;
+      const idx = readerState.savedQuoteIds.indexOf(qId);
+      const statusEl = document.getElementById(`status-${qId}`);
+      if (idx === -1) {
+        readerState.savedQuoteIds.push(qId);
+        if (statusEl) statusEl.textContent = `Citazione aggiunta ai tuoi preferiti.`;
+      } else {
+        readerState.savedQuoteIds.splice(idx, 1);
+        if (statusEl) statusEl.textContent = `Citazione rimossa dai preferiti.`;
+      }
+      renderReaderUI();
+      await persistReaderState();
+    }
+
+    async function toggleBookmark(sceneId, label) {
+      if (readerState.bookmark && readerState.bookmark.id === sceneId) {
+        readerState.bookmark = null;
+      } else {
+        readerState.bookmark = { id: sceneId, label: label };
+      }
+      renderReaderUI();
+      await persistReaderState();
+    }
+
+    async function clearBookmark() {
+      readerState.bookmark = null;
+      renderReaderUI();
+      await persistReaderState();
+    }
+
+    function jumpToScene(sceneId) {
+      const target = document.getElementById(sceneId);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    async function handleCommentSubmit(event) {
+      event.preventDefault();
+      const nameInput = document.getElementById('reader-name');
+      const sceneInput = document.getElementById('reader-scene');
+      const commentInput = document.getElementById('reader-comment');
+      const feedback = document.getElementById('comment-feedback');
+
+      if (!nameInput || !sceneInput || !commentInput || !feedback) return;
+
+      const author = nameInput.value.trim();
+      const scene = sceneInput.value;
+      const text = commentInput.value.trim();
+
+      if (author.length < 2) {
+        feedback.className = `form-feedback is-error`;
+        feedback.textContent = `Inserisci il tuo nome (almeno 2 caratteri) prima di pubblicare.`;
+        nameInput.focus();
+        return;
+      }
+      if (text.length < 5) {
+        feedback.className = `form-feedback is-error`;
+        feedback.textContent = `Scrivi almeno una breve frase di commento sul capitolo.`;
+        commentInput.focus();
+        return;
+      }
+
+      const now = new Date();
+      const dateStr = now.toLocaleDateString('it-IT', { day: '2-digit', month: 'short', year: 'numeric' });
+      readerState.comments.unshift({
+        id: `c_${Date.now()}`,
+        author: author,
+        scene: scene,
+        text: text,
+        date: dateStr
+      });
+
+      nameInput.value = ``;
+      commentInput.value = ``;
+      feedback.className = `form-feedback is-success`;
+      feedback.textContent = `Commento salvato nel tuo taccuino di lettura.`;
+
+      renderReaderUI();
+      await persistReaderState();
+    }
+
+    async function removeComment(commentId, btn) {
+      if (btn && btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = `Conferma`;
+        return;
+      }
+      readerState.comments = readerState.comments.filter((c) => c.id !== commentId);
+      renderReaderUI();
+      await persistReaderState();
+    }
+
+    async function toggleFollowUpcoming() {
+      readerState.followingUpcoming = !readerState.followingUpcoming;
+      renderReaderUI();
+      await persistReaderState();
+    }
+
+    function exportReaderNotes() {
+      const status = document.getElementById('export-status');
+      const lines = [
+        `ilcanediGesu.it — I tuoi appunti sul Capitolo I: Dodici e il nome Kalev`,
+        `====================================================================`,
+        ``
+      ];
+
+      if (readerState.bookmark) {
+        lines.push(`Segnalibro attivo: ${readerState.bookmark.label}`);
+        lines.push(``);
+      }
+
+      if (readerState.savedQuoteIds.length > 0) {
+        lines.push(`Citazioni salvate:`);
+        readerState.savedQuoteIds.forEach((id) => {
+          const q = QUOTES_MAP[id];
+          if (q) lines.push(`- ${q.text} (${q.source})`);
+        });
+        lines.push(``);
+      }
+
+      if (readerState.comments.length > 0) {
+        lines.push(`I tuoi commenti:`);
+        readerState.comments.forEach((c) => {
+          lines.push(`- [${c.date}] ${c.author} (${c.scene}): ${c.text}`);
+        });
+        lines.push(``);
+      }
+
+      if (!readerState.bookmark && readerState.savedQuoteIds.length === 0 && readerState.comments.length === 0) {
+        if (status) status.textContent = `Salva prima almeno un segnalibro, una citazione o un commento.`;
+        return;
+      }
+
+      const content = lines.join('\n');
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === 'function') {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: 'text/plain',
+          encoding: 'UTF-8',
+          filename: 'appunti-kalev-capitolo-1.txt'
+        });
+        if (status) status.textContent = `File appunti-kalev-capitolo-1.txt pronto per il download.`;
+      } else {
+        copyTextToClipboard(content, status);
+      }
+    }
+
+    async function initReaderApp() {
+      window.addEventListener('scroll', updateReadingProgress, { passive: true });
+      updateReadingProgress();
+
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === 'object') {
+            if (saved.bookmark && saved.bookmark.id && saved.bookmark.label) {
+              readerState.bookmark = saved.bookmark;
+            }
+            if (Array.isArray(saved.savedQuoteIds)) {
+              readerState.savedQuoteIds = saved.savedQuoteIds.filter((id) => Boolean(QUOTES_MAP[id]));
+            }
+            if (Array.isArray(saved.comments)) {
+              readerState.comments = saved.comments;
+            }
+            if (typeof saved.followingUpcoming === 'boolean') {
+              readerState.followingUpcoming = saved.followingUpcoming;
+            }
+          }
+        }
+      } catch (err) {
+        // Proceed with empty initial reader state
+      }
+
+      renderReaderUI();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initReaderApp);
+  </script>
+</body>
+</html>
