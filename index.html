@@ -5,25 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Scopri la storia di Kalev, il cane di Gesù: un racconto illustrato di fedeltà e amicizia.">
   <title>Kalev, il cane di Gesù</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       color-scheme: light;
-      --paper: #faf6ed;
-      --ink: #292b28;
-      --muted: #58554e;
-      --cedar: #684536;
-      --terracotta: #994b34;
-      --border: #d8c8b6;
+      --paper: #d6b38d;
+      --card: #f3e2b3;
+      --ink: #4a2c14;
+      --muted: #5c3a1e;
+      --cedar: #78350f;
+      --terracotta: #92400e;
+      --border: #80634d;
     }
 
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
       background: var(--paper);
       color: var(--ink);
-      font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.7;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 32px;
+      line-height: 1.6;
+      overflow-wrap: anywhere;
     }
     a { color: inherit; }
     a:focus-visible, button:focus-visible {
@@ -34,9 +40,9 @@
     .site-header { padding-block: 1.4rem; border-bottom: 1px solid var(--border); }
     .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
     .site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
-    .site-nav .button { min-height: 2.6rem; padding: .55rem .85rem; }
+    .site-nav .button { min-height: 44px; padding: .55rem .85rem; }
     .brand, .eyebrow {
-      font-family: Arial, sans-serif;
+      font-family: "Plus Jakarta Sans", sans-serif;
       font-size: .73rem;
       font-weight: 700;
       letter-spacing: .16em;
@@ -44,13 +50,13 @@
     }
     .brand { color: var(--cedar); text-decoration: none; }
     .eyebrow { color: var(--terracotta); margin: 0 0 1rem; }
-    h1, h2 { color: var(--cedar); font-weight: 400; line-height: 1.1; }
-    h1 { font-size: clamp(3rem, 9vw, 6.5rem); letter-spacing: -.045em; margin: 0; }
-    h2 { font-size: clamp(2.2rem, 5vw, 3.8rem); letter-spacing: -.035em; margin: 0 0 1.5rem; }
+    h1, h2 { color: var(--cedar); font-family: "Cinzel", serif; font-weight: 700; line-height: 1.25; }
+    h1 { font-size: 36.8px; margin: 0; }
+    h2 { font-size: 36.8px; margin: 0 0 1.5rem; }
     p { margin: 0 0 1.2rem; }
     .hero { padding-block: 4rem; }
     .hero-copy { max-width: 39rem; }
-    .subtitle { font-size: clamp(1.25rem, 2.6vw, 1.65rem); line-height: 1.5; margin-top: 1.5rem; }
+    .subtitle { font-size: inherit; line-height: 1.6; margin-top: 1.5rem; }
     .synopsis { color: var(--muted); }
     .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
     .button {
@@ -62,40 +68,52 @@
       border: 1px solid var(--terracotta);
       background: var(--terracotta);
       color: #fff;
-      font: 700 .88rem/1.3 Arial, sans-serif;
+      font: 700 16px/1.3 "Plus Jakarta Sans", sans-serif;
       text-align: center;
       text-decoration: none;
     }
     .button:hover { background: var(--cedar); border-color: var(--cedar); }
     .button-secondary { background: transparent; color: var(--cedar); border-color: var(--cedar); }
     .button-secondary:hover { color: #fff; }
-    .button:disabled { background: #e4d8c9; border-color: #e4d8c9; color: #554f48; cursor: not-allowed; }
+    .button:disabled { background: var(--card); border-color: var(--border); color: var(--muted); cursor: not-allowed; }
     figure { margin: 3rem 0 0; }
     .illustration-placeholder {
       display: grid;
       min-height: 21rem;
       place-items: center;
       padding: 2rem;
-      border: 1px solid #cdb9a2;
-      background: #e8d9c4;
+      border: 1px solid var(--border);
+      background: var(--card);
       color: var(--cedar);
       text-align: center;
       font-style: italic;
     }
-    figcaption { color: var(--muted); font-size: .9rem; font-style: italic; margin-top: .9rem; }
+    figcaption { color: var(--muted); font-size: inherit; font-style: italic; margin-top: .9rem; }
     .reading { padding-block: 4.5rem; border-top: 1px solid var(--border); }
     .reading-inner { max-width: 43rem; margin-inline: auto; }
-    .chapter-text { font-size: 1.1rem; }
+    .chapter-text { font-size: inherit; }
     .webbook { padding-block: 1rem 4.5rem; }
-    .webbook-card { padding: clamp(2rem, 6vw, 4.5rem); background: #eee2d1; }
+    .webbook-card { padding: clamp(2rem, 6vw, 4.5rem); background: var(--card); }
     .webbook-card p:not(.eyebrow), .community p:not(.eyebrow) { max-width: 43rem; }
-    .community { padding-block: 4.5rem; background: #e1d1bc; }
-    .note { color: var(--muted); font-size: .9rem; margin-top: 1rem; }
-    footer { padding-block: 1.5rem; color: var(--muted); font-size: .85rem; }
+    .community { padding-block: 4.5rem; background: var(--card); }
+    .note { color: var(--muted); font-size: inherit; margin-top: 1rem; }
+    footer { padding-block: 1.5rem; color: var(--muted); font-size: 16px; }
     @media (min-width: 52rem) {
       .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 5rem; align-items: center; padding-block: 6rem; }
       figure { margin: 0; }
       .illustration-placeholder { min-height: 33rem; }
+    }
+    @media (max-width: 600px) {
+      body { font-size: clamp(16px, 4.1vw, 18px); line-height: 1.55; }
+      .wrap { width: calc(100% - 20px); }
+      .site-header { padding-block: 10px; }
+      .header-inner, .site-nav { gap: 8px; }
+      h1, h2 { font-size: clamp(18px, 5vw, 22px); line-height: 1.25; }
+      .subtitle { line-height: 1.55; }
+      .hero, .reading, .community { padding-block: 2rem; }
+      .webbook { padding-block: 0 2rem; }
+      .webbook-card { padding: 14px; border: 1px solid var(--border); border-radius: 12px; }
+      .illustration-placeholder { min-height: 14rem; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
