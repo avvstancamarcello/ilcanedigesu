@@ -78,15 +78,17 @@
     .button:disabled { background: var(--card); border-color: var(--border); color: var(--muted); cursor: not-allowed; }
     figure { margin: 3rem 0 0; }
     .illustration-placeholder {
-      display: grid;
+      display: block;
       min-height: 21rem;
-      place-items: center;
-      padding: 2rem;
+      padding: 0;
       border: 1px solid var(--border);
       background: var(--card);
-      color: var(--cedar);
-      text-align: center;
-      font-style: italic;
+    }
+    .illustration-placeholder img {
+      display: block;
+      width: 100%;
+      height: 21rem;
+      object-fit: cover;
     }
     figcaption { color: var(--muted); font-size: inherit; font-style: italic; margin-top: .9rem; }
     .reading { padding-block: 4.5rem; border-top: 1px solid var(--border); }
@@ -102,6 +104,7 @@
       .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 5rem; align-items: center; padding-block: 6rem; }
       figure { margin: 0; }
       .illustration-placeholder { min-height: 33rem; }
+      .illustration-placeholder img { height: 33rem; }
     }
     @media (max-width: 600px) {
       body { font-size: clamp(16px, 4.1vw, 18px); line-height: 1.55; }
@@ -114,6 +117,7 @@
       .webbook { padding-block: 0 2rem; }
       .webbook-card { padding: 14px; border: 1px solid var(--border); border-radius: 12px; }
       .illustration-placeholder { min-height: 14rem; }
+      .illustration-placeholder img { height: 14rem; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -145,7 +149,9 @@
         </div>
       </div>
       <figure>
-        <div class="illustration-placeholder">Illustrazione di Kalev sui trucioli</div>
+        <div class="illustration-placeholder">
+          <img src="./2-trucioli-di-legno.png" alt="Giuseppe insegna a Kalev a lavorare il legno nella bottega di Nazareth">
+        </div>
         <figcaption>Nella quiete della bottega di Nazareth, tra il profumo del cedro e il calore del focolare, comincia il viaggio di un cucciolo chiamato «tutto cuore».</figcaption>
       </figure>
     </section>
