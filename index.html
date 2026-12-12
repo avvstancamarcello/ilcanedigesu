@@ -32,6 +32,9 @@
     }
     .wrap { width: min(100% - 2.5rem, 72rem); margin-inline: auto; }
     .site-header { padding-block: 1.4rem; border-bottom: 1px solid var(--border); }
+    .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+    .site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+    .site-nav .button { min-height: 2.6rem; padding: .55rem .85rem; }
     .brand, .eyebrow {
       font-family: Arial, sans-serif;
       font-size: .73rem;
@@ -82,7 +85,7 @@
     figcaption { color: var(--muted); font-size: .9rem; font-style: italic; margin-top: .9rem; }
     .reading { padding-block: 4.5rem; border-top: 1px solid var(--border); }
     .reading-inner { max-width: 43rem; margin-inline: auto; }
-    .chapter-placeholder { font-size: 1.1rem; color: var(--muted); }
+    .chapter-text { font-size: 1.1rem; }
     .webbook { padding-block: 1rem 4.5rem; }
     .webbook-card { padding: clamp(2rem, 6vw, 4.5rem); background: #eee2d1; }
     .webbook-card p:not(.eyebrow), .community p:not(.eyebrow) { max-width: 43rem; }
@@ -101,7 +104,14 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="wrap"><a class="brand" href="#inizio">il cane di Gesù</a></div>
+    <div class="wrap header-inner">
+      <a class="brand" href="#inizio">il cane di Gesù</a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a class="button button-secondary" href="#capitolo-1">Capitolo I</a>
+        <a class="button button-secondary" href="./ilcanediGesu.it_—_Vetrina_Web_Capitolo_I_(v3).html">Web Book</a>
+        <a class="button" href="https://dogapp.it/">DogApp · PWA</a>
+      </nav>
+    </div>
   </header>
 
   <main id="inizio">
@@ -113,7 +123,7 @@
         <p class="synopsis">Nato piccolo e fragile in una notte rischiarata dalle stelle, un cucciolo dai riccioli dorati custodisce il segreto sussurratogli dalla madre: nel mondo sentirà tante voci frettolose, ma una sola gli farà battere forte il cuore. Tra i banchi affollati del mercato di Nazareth, due mani che profumano di legno di cedro lo sollevano con premura. Da quell'istante non sarà più soltanto un numero tra i cuccioli, <em>Dodici</em>, ma diventerà <strong>Kalev</strong> — «tutto cuore». Un racconto luminoso sulla fedeltà silenziosa, sulla fiducia e su quell'amicizia profonda che unisce da sempre l'uomo e il suo cane.</p>
         <div class="actions">
           <a class="button" href="#capitolo-1">Leggi il Capitolo I</a>
-          <a class="button button-secondary" href="./webbook-capitolo-1.html">Sfoglia il Web Book illustrato</a>
+          <a class="button button-secondary" href="./ilcanediGesu.it_—_Vetrina_Web_Capitolo_I_(v3).html">Sfoglia il Web Book illustrato</a>
         </div>
       </div>
       <figure>
@@ -125,8 +135,19 @@
     <section class="reading" id="capitolo-1" aria-labelledby="titolo-capitolo">
       <div class="wrap reading-inner">
         <p class="eyebrow">La storia di Kalev</p>
-        <h2 id="titolo-capitolo">Capitolo I</h2>
-        <p class="chapter-placeholder">Il testo del Capitolo I sarà disponibile prossimamente.</p>
+        <h2 id="titolo-capitolo">Capitolo I · Dodici, l'incontro a Nazareth e la promessa</h2>
+        <div class="chapter-text">
+          <p>Nella notte in cui una stella nuova rischiarò la campagna, in una stalla riparata dal vento, una cagna pastore dal pelo color miele diede alla luce dodici cuccioli. L'ultimo era piccolo e fragile come solo un neonato appare. Il pelo dell'ultimo partorito era di colore dorato come la polvere del deserto, ed i riccioli erano soffici come zucchero filato. La madre lo chiamò semplicemente <strong>Dodici</strong> e, prima che crescessero abbastanza da cercare casa altrove, gli sussurrò all'orecchio un segreto antico: <em>«Nel mondo incontrerai molte voci, frettolose ed incomprensibili, ma una sola farà battere forte il tuo cuore. Avvicinati a colui del quale comprenderai la voce: solo allora avrai trovato la tua casa»</em>.</p>
+          <p>Quando i cuccioli furono pronti per essere affidati, la cucciolata fu portata al mercato di Nazareth. Era un momento delicato e pieno di incognite: tra i banchi affollati di fichi secchi, anfore e tessuti, i piccoli rischiavano di essere separati e affidati a padroni distratti, sempre di corsa o troppo severi per prendersi cura di un cane minuto. Dodici osservava i passanti tra il vociare dei mercanti e i richiami dei cammellieri, sentendo solo un frastuono confuso, finché il suo sguardo non incrociò quello di un giovane artigiano fermo vicino alla bottega del legname.</p>
+          <p>Quel giovane era Gesù: protese le sue mani per sollevare Dodici con premura, mentre dalle sue dita saliva un profumo buono di pialla e legno di cedro, e gli parlò con una voce limpida e serena: <em>«Vieni, piccolo… <strong>Io Sono</strong> Gesù»</em>.</p>
+          <p>Dodici si fermò di colpo. Il suono di quell'<strong>"Io Sono"</strong> gli attraversò il petto come una promessa solenne di vita insieme, antica e semplicissima allo stesso tempo: <em>io sono tutto per te, e tu sarai tutto per me</em>. Era il patto segreto che ogni cuore fedele riconosce al primo sguardo, e che lungo il cammino avrebbe preso la forma di una luce ancora più grande: <em>«Io sono la verità, la luce, la via»</em>.</p>
+          <p>Gesù lo strinse a sé e gli disse: <em>«Non sarai più soltanto un numero tra i cuccioli, ma sarai <strong>Kalev</strong>, che significa "tutto cuore" e "colui che ascolta con fedeltà"»</em>.</p>
+          <p>Da quel giorno la bottega di Giuseppe divenne la sua casa. Tra il profumo dei trucioli di cedro, la resina di terebinto e il pane appena sfornato da Maria, Kalev cresceva attento e silenzioso, dormendo accanto al banco da lavoro mentre Giuseppe piallava le travi e ascoltando Gesù che, la sera, gli parlava dei più deboli e degli ultimi. In quegli anni, Kalev imparò in silenzio a riconoscere i frutti, le erbe, i tuberi e gli ortaggi che gli uomini consumavano nei pranzi, ed i legumi che raccoglievano nei campi per cuocerli al focolare. Imparò a riconoscere le piante ed indicarle a Maria, nei campi che attraversavano nelle passeggiate insieme. Imparò a percepire il mormorio dei ruscelli dove Maria riempiva orci di acqua fresca e pulita, e sapeva condurla al fiume dove lavava la biancheria della famiglia.</p>
+          <p>Passarono gli anni e giunse il mattino in cui Gesù, ormai pronto per la sua missione, si preparò a lasciare Nazareth.</p>
+          <p>Arrivò il giorno in cui il profumo dei trucioli di legno e gli odori familiari sarebbero stati sostituiti dall'odore quotidiano della polvere dei viaggi con Gesù e dall'odore della terra arsa dal sole, ma anche dell'ombra dei boschi, degli alberi delle oasi, accompagnati dai profumi della macchia mediterranea. Sulla soglia di casa, l'aria sapeva di distacco e di attesa. Kalev si avvicinò a Maria e a Giuseppe: con uno sguardo limpido e fermo promise in silenzio di vegliare su Gesù lungo ogni strada, di anticiparne i passi e di non lasciarlo mai solo.</p>
+          <p>Maria comprese quella promessa senza bisogno di parole. Si chinò con un sorriso commosso e pose delicatamente la mano sul petto di Kalev. In quell'istante, proprio sotto le sue dita, sul pelo beige del piccolo cane comparve la forma di un piccolo cuore, del colore della polvere rossastra — lo stesso colore della polvere dei sentieri che Kalev avrebbe percorso accanto a Gesù.</p>
+          <p><em>«Va', piccolo araldo»</em>, sussurrò Maria rassicurata. Quando la porta si aprì sulle prime luci dell'alba, Kalev scattò sulla strada sassosa davanti a Gesù, con la coda a bandiera alta e il cuore pronto a preparare la via.</p>
+        </div>
       </div>
     </section>
 
@@ -134,8 +155,8 @@
       <div class="webbook-card">
         <p class="eyebrow">Le immagini del racconto</p>
         <h2 id="titolo-webbook">Un'esperienza illustrata: il Web Book del Capitolo I</h2>
-        <p>Oltre alla lettura tradizionale, puoi entrare nel mondo di Kalev attraverso il Web Book dedicato al primo capitolo: un percorso visivo tra la stalla di Nazareth, la bottega dei trucioli di legno e le prime impronte sui sentieri, con le frasi più belle del racconto da portare con te.</p>
-        <div class="actions"><a class="button" href="./webbook-capitolo-1.html">Apri il Web Book del Capitolo I</a></div>
+        <p>Oltre alla lettura del capitolo, puoi entrare nel mondo di Kalev attraverso il Web Book: una versione illustrata alternativa del racconto, tra la stalla di Nazareth, la bottega e i sentieri della Galilea.</p>
+        <div class="actions"><a class="button" href="./ilcanediGesu.it_—_Vetrina_Web_Capitolo_I_(v3).html">Apri il Web Book del Capitolo I</a></div>
       </div>
     </section>
 
