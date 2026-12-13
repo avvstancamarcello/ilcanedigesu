@@ -1554,16 +1554,9 @@
 
         <div class="community-cta-box">
           <p>
-            Fai parte dei <strong>30.000 follower</strong> che accompagnano questa storia fin dal primo giorno?
-            Segna il tuo interesse per leggere subito i Capitoli II, III e IV appena saranno online su
-            <strong>ilcanediGesu.it</strong>.
+            I prossimi capitoli saranno annunciati su <strong>Facebook</strong>, <strong>Instagram</strong>
+            e in <strong>DogApp</strong>. Apri l'app per consultare le novità: non vengono inviate notifiche automatiche.
           </p>
-          <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-md);">
-            <button type="button" class="btn-primary" id="follow-episodes-btn" onclick="toggleFollowUpcoming()">
-              Segui le prossime puntate (Capitoli II, III e IV)
-            </button>
-            <span class="inline-status" id="follow-status" aria-live="polite"></span>
-          </div>
         </div>
       </section>
     </main>
@@ -1595,8 +1588,7 @@
     let readerState = {
       bookmark: null,
       savedQuoteIds: [],
-      comments: [],
-      followingUpcoming: false
+      comments: []
     };
 
     function escapeHtml(str) {
@@ -1614,8 +1606,7 @@
           await window.notebookAppApi.setAppState({
             bookmark: readerState.bookmark,
             savedQuoteIds: readerState.savedQuoteIds,
-            comments: readerState.comments,
-            followingUpcoming: readerState.followingUpcoming
+            comments: readerState.comments
           });
         }
       } catch (err) {
@@ -1729,18 +1720,6 @@
         }
       }
 
-      // Update follow upcoming button
-      const followBtn = document.getElementById('follow-episodes-btn');
-      const followStatus = document.getElementById('follow-status');
-      if (followBtn && followStatus) {
-        if (readerState.followingUpcoming) {
-          followBtn.textContent = `Iscrizione alle prossime puntate salvata`;
-          followStatus.textContent = `Ti abbiamo segnato tra i lettori in attesa dei Capitoli II, III e IV su ilcanediGesu.it.`;
-        } else {
-          followBtn.textContent = `Segui le prossime puntate (Capitoli II, III e IV)`;
-          followStatus.textContent = ``;
-        }
-      }
     }
 
     function copyTextToClipboard(text, statusEl) {
@@ -1884,12 +1863,6 @@
       await persistReaderState();
     }
 
-    async function toggleFollowUpcoming() {
-      readerState.followingUpcoming = !readerState.followingUpcoming;
-      renderReaderUI();
-      await persistReaderState();
-    }
-
     function exportReaderNotes() {
       const status = document.getElementById('export-status');
       const lines = [
@@ -1977,9 +1950,6 @@
             }
             if (Array.isArray(saved.comments)) {
               readerState.comments = saved.comments;
-            }
-            if (typeof saved.followingUpcoming === 'boolean') {
-              readerState.followingUpcoming = saved.followingUpcoming;
             }
           }
         }
