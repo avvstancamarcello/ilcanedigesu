@@ -109,9 +109,21 @@
     .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
     .booking-link { color: var(--cedar); font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 3px; }
     @media (min-width: 52rem) {
-      .hero { padding-block: 6rem; }
+      .site-header { padding-block: .75rem; }
+      .hero { padding-block: 1.5rem 2rem; }
+      .hero-copy {
+        max-width: 68rem;
+        display: grid;
+        grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+        gap: 1rem 2rem;
+        align-items: start;
+      }
+      .hero-copy h1 { grid-column: 1 / -1; }
+      .hero-copy figure { width: 100%; margin: 0; }
+      .hero-copy figcaption { margin-top: .5rem; }
+      .hero-copy .subtitle { margin-top: 0; }
+      .hero-copy .actions { margin-top: 1rem; }
       h2 { font-size: 40px; }
-      figure { margin: 1.5rem auto 0; }
       .illustration-placeholder { min-height: 0; }
     }
     @media (max-width: 600px) {
@@ -160,10 +172,12 @@
           </div>
           <figcaption>«Io sono tutto per te, tu sarai tutto per me».</figcaption>
         </figure>
-        <p class="subtitle">Il viaggio di un cucciolo chiamato Kalev, che significa «tutto cuore». La storia di un legame fedele lungo le strade della Galilea, raccontata ad altezza di zampa.</p>
-        <p class="synopsis">Nato piccolo e fragile in una notte rischiarata dalle stelle, un cucciolo dai riccioli dorati custodisce il segreto sussurratogli dalla madre: nel mondo sentirà tante voci frettolose, ma una sola gli farà battere forte il cuore. Tra i banchi affollati del mercato di Nazareth, due mani che profumano di legno di cedro lo sollevano con premura. Da quell'istante non sarà più soltanto un numero tra i cuccioli, <em>Dodici</em>, ma diventerà <strong>Kalev</strong> — «tutto cuore». Un racconto luminoso sulla fedeltà silenziosa, sulla fiducia e su quell'amicizia profonda che unisce da sempre l'uomo e il suo cane.</p>
-        <div class="actions">
-          <a class="button" href="#capitolo-1">Leggi il Capitolo I</a>
+        <div class="hero-details">
+          <p class="subtitle">Il viaggio di un cucciolo chiamato Kalev, che significa «tutto cuore». La storia di un legame fedele lungo le strade della Galilea, raccontata ad altezza di zampa.</p>
+          <p class="synopsis">Nato piccolo e fragile in una notte rischiarata dalle stelle, un cucciolo dai riccioli dorati custodisce il segreto sussurratogli dalla madre: nel mondo sentirà tante voci frettolose, ma una sola gli farà battere forte il cuore. Tra i banchi affollati del mercato di Nazareth, due mani che profumano di legno di cedro lo sollevano con premura. Da quell'istante non sarà più soltanto un numero tra i cuccioli, <em>Dodici</em>, ma diventerà <strong>Kalev</strong> — «tutto cuore». Un racconto luminoso sulla fedeltà silenziosa, sulla fiducia e su quell'amicizia profonda che unisce da sempre l'uomo e il suo cane.</p>
+          <div class="actions">
+            <a class="button" href="#capitolo-1">Leggi il Capitolo I</a>
+          </div>
         </div>
       </div>
     </section>
