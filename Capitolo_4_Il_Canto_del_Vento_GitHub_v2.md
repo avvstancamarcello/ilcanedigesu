@@ -1,6 +1,6 @@
 # CAPITOLO IV • IL CANTO DEL VENTO: CUSTODE DELLA PAROLA DEL MAESTRO
 
-> **Nota per GitHub Pages / Copilot:** Le illustrazioni di questo capitolo sono predisposte per la cartella `images/cap4/` in formato `.webp` e il fascicolo PDF scaricabile in `download/Capitolo_4_Il_Canto_del_Vento_Illustrato_v2.pdf`.
+> **Nota per GitHub Pages / Copilot:** Le illustrazioni di questo capitolo sono predisposte per la cartella `images/cap4/` in formato `.webp` e `.jpg`; il fascicolo PDF è scaricabile da `download/Capitolo_4_Il_Canto_del_Vento_Illustrato_v2.pdf`.
 
 La **Parola** del Maestro correva ormai viva di valle in valle, come un soffio di vento buono, capace di riscaldare e risvegliare i cuori alla missione del bene reciproco. Ma proprio quell'Amore contagioso cominciava a far paura a chi governava usando il potere privo di sentimenti. Alcuni Farisei, incapaci di fermare la folla che lo ascoltava, avevano iniziato a descriverlo nei palazzi come un pericoloso rivoluzionario, un nemico dell'ordine e del potere di Erode. Così, lungo le strade della Galilea, avevano preso a muoversi drappelli di soldati armati, incaricati di cercarlo e catturarlo prima che la sua voce giungesse troppo lontano.
 
@@ -11,6 +11,10 @@ Quel pomeriggio il vento soffiava da settentrione, portando con sé un suono che
 Kalev lanciò uno sguardo verso la radura sottostante, dove Gesù stava parlando a un gruppo di pescatori, di donne e di bambini seduti sull'erba. Non c'era tempo per fuggire di nascosto, né Kalev avrebbe mai permesso che qualcuno rispondesse alla forza con i denti. Serviva un'altra via: bisognava difendere quel cerchio di pace perché la **Parola** del Maestro potesse continuare a risuonare viva, senza essere interrotta.
 
 ![Tavola 1 — Il diversivo pacifico: i soldati di Erode seguono lo stormo nel cielo e il richiamo dei cani lontano dalla radura di Gesù, mentre Kalev vigila dal sentiero](images/cap4/tavola_04_soldati_stormo_cani_vento_v4.webp)
+
+![Mappa della Galilea: il percorso di Gesù da Nazareth alla riva del lago e i percorsi dei soldati di Erode depistati dagli stormi](images/cap4/mappa_pergamena_galilea_percorso_gesu_depistaggio_soldati.jpg)
+
+*Mappa — Il cammino di Gesù e il depistaggio dei soldati di Erode attraverso la Galilea.*
 
 Il piccolo cane salì su una pietra bianca esposta alla brezza, puntò il muso verso le colline opposte — dalla parte contraria a quella in cui si trovava Gesù — e lanciò al vento un richiamo limpido, profondo e cadenzato. Era un ordine preciso diretto a tutta la rete di cani che aveva conosciuto e formato nei villaggi attraversati nei mesi precedenti.
 
