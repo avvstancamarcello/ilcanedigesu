@@ -10,6 +10,8 @@ Quel pomeriggio il vento soffiava da settentrione, portando con sé un suono che
 
 Kalev lanciò uno sguardo verso la radura sottostante, dove Gesù stava parlando a un gruppo di pescatori, di donne e di bambini seduti sull'erba. Non c'era tempo per fuggire di nascosto, né Kalev avrebbe mai permesso che qualcuno rispondesse alla forza con i denti. Serviva un'altra via: bisognava difendere quel cerchio di pace perché la **Parola** del Maestro potesse continuare a risuonare viva, senza essere interrotta.
 
+![Tavola 1 — Il diversivo pacifico: i soldati di Erode seguono lo stormo nel cielo e il richiamo dei cani lontano dalla radura di Gesù, mentre Kalev vigila dal sentiero](images/cap4/tavola_04_soldati_stormo_cani_vento_v4.webp)
+
 Il piccolo cane salì su una pietra bianca esposta alla brezza, puntò il muso verso le colline opposte — dalla parte contraria a quella in cui si trovava Gesù — e lanciò al vento un richiamo limpido, profondo e cadenzato. Era un ordine preciso diretto a tutta la rete di cani che aveva conosciuto e formato nei villaggi attraversati nei mesi precedenti.
 
 Pochi istanti dopo, da un villaggio lontano oltre la valle, un primo cane rispose. Poi un secondo, poi dieci, poi un coro intero di ululati solenni si alzò all'unisono verso il cielo, esattamente nel tono con cui i branchi erano soliti annunciare l'arrivo e la presenza di Gesù tra le case.
@@ -21,8 +23,6 @@ Laggiù, sul sentiero polveroso, il comandante del drappello di Erode fermò i c
 *«È là!»*, gridò il capo dei soldati indicando l'orizzonte opposto. *«Seguite gli uccelli e il coro dei cani: lo prenderemo prima del tramonto!»*
 
 I cavalli spronarono al galoppo nella direzione sbagliata, sollevando nuvole di polvere sempre più lontane. Non potevano immaginare che quell'intero segnale fosse un diversivo pacifico ordinato da Kalev, senza una sola goccia di sangue né un solo ringhio, per condurre gli inseguitori lontano dalla vera posizione di Gesù.
-
-![Tavola 1 — Il diversivo pacifico: i soldati di Erode seguono lo stormo nel cielo e il richiamo dei cani lontano dalla radura di Gesù, mentre Kalev vigila dal sentiero](images/cap4/tavola_04_soldati_stormo_cani_vento_v4.webp)
 
 I soldati di Erode cercavano le tracce di Gesù e i segni della ribellione che provocava, ma invece, giunti nei villaggi, trovavano soltanto chi parlava bene di Lui. I segni della rivoluzione, tanto temuta dai Farisei, erano gli ammalati guariti, le anime liberate dall'angoscia del futuro, le famiglie e le comunità ancora stupìte dai suoi miracoli. Le buone novelle erano le uniche tracce che Gesù lasciava al suo passaggio: così i soldati, che cercavano le tracce di Gesù per catturarlo come impostore, trovavano invece le tracce della Sua Verità. Il Figlio dell'Uomo riusciva a cambiare i sentimenti del cuore, e questa trasformazione accadde anche al Capo del drappello di soldati. Lo stesso comandante rimase folgorato dalla Verità, scoprendo che Gesù aveva diffuso un seme capace di germogliare nel cuore di chiunque lo avesse cercato; imparò così a riconoscere la profezia degli stormi di uccelli e a seguirli nel cielo, ben sapendo che non avrebbe trovato Gesù, ma soltanto i racconti di ciò che un uomo buono aveva detto e fatto.
 
