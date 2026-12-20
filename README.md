@@ -17,4 +17,11 @@ maiuscole e le minuscole.
 
 Il quinto capitolo è disponibile in `capitolo-5.html`, con le due tavole in
 `images/cap5/`. La navigazione collega il Capitolo IV, la home e
-`capitolo-6.html`, pagina provvisoria in attesa del prossimo capitolo.
+`capitolo-6.html`.
+
+Il sesto capitolo, «I bambini sotto il fico e la custodia del branco», è
+disponibile in `capitolo-6.html`, con le due tavole in `images/cap6/`:
+`tavola_06_scuola_del_fico.webp` e `tavola_06b_custodia_cerchio_fico.webp`.
+I WebP derivano dalle illustrazioni JPEG originali conservate nella radice.
+La navigazione collega il Capitolo V, la home e `capitolo-7.html`, pagina
+provvisoria in attesa del prossimo capitolo.
