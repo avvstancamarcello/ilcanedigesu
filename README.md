@@ -14,3 +14,7 @@ possono richiamare con percorsi relativi, ad esempio:
 
 Sostituire `immagine.webp` con il nome del file caricato, rispettando le
 maiuscole e le minuscole.
+
+Il quinto capitolo è disponibile in `capitolo-5.html`, con le due tavole in
+`images/cap5/`. La navigazione collega il Capitolo IV, la home e
+`capitolo-6.html`, pagina provvisoria in attesa del prossimo capitolo.
