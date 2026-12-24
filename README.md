@@ -25,3 +25,7 @@ disponibile in `capitolo-6.html`, con le due tavole in `images/cap6/`:
 I WebP derivano dalle illustrazioni JPEG originali conservate nella radice.
 La navigazione collega il Capitolo V, la home e `capitolo-7.html`, pagina
 provvisoria in attesa del prossimo capitolo.
+
+L'Inno di Marcia si trova in `inno.html`, con l'illustrazione in
+`images/illustrazione_inno_batti_cinque.webp`. Dalla home e dai capitoli si
+accede anche alla bacheca esterna `https://dogapp.it/blog.html`.
