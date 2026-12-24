@@ -1,0 +1,12 @@
+.scout-invito {
+  max-width: 52rem;
+  margin: 0 auto 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid #80634d;
+  border-radius: 12px;
+  background: #f3e2b3;
+  color: #4a2c14;
+}
+
+.scout-invito p { margin: 0; }
+.scout-invito a { color: #78350f; font-weight: 700; }

@@ -28,10 +28,10 @@
       --outline-variant: #cbc5b8;
 
       /* Accents */
-      --primary: #366948;
+      --primary: #92400e;
       --on-primary: #ffffff;
-      --primary-container: #d8efe0;
-      --on-primary-container: #1f4d30;
+      --primary-container: #f3e2b3;
+      --on-primary-container: #78350f;
       --secondary: #5c635c;
       --tertiary: #8f5822;
       --tertiary-container: #f2d4a7;
@@ -68,7 +68,7 @@
       /* Shared tokens */
       --positive: #366948;
       --warning: #8f5822;
-      --focus: #366948;
+      --focus: #78350f;
 
       /* Type scale (Narrative, outdoor mobile-first legible) */
       --display-size: clamp(2.125rem, 1.4rem + 3.2vw, 3rem);
@@ -120,6 +120,12 @@
       overflow: hidden;
     }
     .page-grid * { min-width: 0; }
+    .hymn-illustration {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: var(--rounded-lg);
+    }
 
     /* Text size outdoor modes */
     body[data-text-scale="grande"] {
@@ -823,7 +829,7 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M15 18l-6-6 6-6"></path>
         </svg>
-        <span>Home · ilcanediGesu.it</span>
+        <span>Torna al Libro</span>
       </a>
 
       <div class="size-switcher" role="group" aria-label="Dimensione testo all'aperto">
@@ -849,6 +855,8 @@
         <span>Passo dopo Zampa · Canone di Marcia</span>
       </div>
     </header>
+
+    <img class="hymn-illustration" src="images/illustrazione_inno_batti_cinque.webp" alt="Illustrazione dell'inno Mano batte zampa" loading="lazy">
 
     <!-- Barra Ritmo Canopy 4/4 -->
     <section class="season-strip" aria-label="Cadenza di marcia quattro quarti">
@@ -1035,6 +1043,8 @@
 
       <p class="refrain-note"><strong>Grido di chiusura a canone:</strong> «Mano batte zampa! Che allegria! Kalev, il cane di Gesù, ci fa compagnia!»</p>
     </article>
+
+    <a class="btn-primary home-cta" href="https://dogapp.it/blog.html" target="_blank" rel="noopener noreferrer">Pubblica il video del tuo Gruppo Scout →</a>
 
     <!-- Sezione Espandibile 2: I 6 Movimenti del Bans strofa per strofa -->
     <section class="disclosure-card" aria-labelledby="bans-heading">
@@ -1240,12 +1250,13 @@
 
     <!-- Footer e Pulsante ben visibile di Ritorno alla Home -->
     <footer class="page-footer">
+      <a class="btn-primary home-cta" href="https://dogapp.it/blog.html" target="_blank" rel="noopener noreferrer">Pubblica il video del tuo Gruppo Scout →</a>
       <a href="index.html" class="btn-primary home-cta">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M3 10.5L12 3l9 7.5"></path>
           <path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"></path>
         </svg>
-        <span>Torna alla Home · ilcanediGesu.it</span>
+        <span>Torna al Libro</span>
       </a>
 
       <p class="credits">
